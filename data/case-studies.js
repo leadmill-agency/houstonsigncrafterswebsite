@@ -7,8 +7,9 @@
 // `story` paragraphs come from the job's Quo call and text history, read the
 // same day. How this file was built, and which jobs were left out and why:
 // HSC/_project/JOB-PAGES-2026-11-30.md.
-//   - `made` overrides the "who built it" sentence. Cabinet and lightbox jobs
-//     use a neutral one until the owner confirms where those are built.
+//   - `made` overrides the "who built it" sentence where the default does not
+//     fit (Nautical Bowls, where we added to an existing sign). Cabinets and
+//     lightboxes are built in our shop (owner, 2026-11-30), so they use the default.
 //   - `permit` is one sentence naming the permitting authority, only where the
 //     job's own paperwork names it.
 // Rules:
@@ -1617,7 +1618,6 @@ const CASES = {
         "Low voltage LED lighting"
       ]
     ],
-    "made": "We designed this sign, prepared the permit drawing, and installed it with our own crew.",
     "story": [
       "The first call was on 5 June 2026 and renderings went out the next morning. The design was approved on 9 June after two rounds of same-day changes.",
       "The church was moving buildings, so the job included taking down the sign at the old building by a fixed date in August. The blue was matched to the church's own colour code, and a sample was approved before the face was made.",
@@ -1982,7 +1982,6 @@ const CASES = {
       ]
     ],
     "permit": "The sign permit for this job went through the City of Houston.",
-    "made": "We designed this sign, prepared the permit drawing, and installed it with our own crew.",
     "story": [
       "We visited the store to measure on 14 April 2026 and sent four mockups, lit and non-lit, the next day.",
       "The City of Houston approved the permit on 14 May, six days after the signed application went in. The sign was built six days after that. The job also included door vinyl with the opening hours."
@@ -2364,8 +2363,7 @@ const CASES = {
         "Existing dedicated 20-amp, 120VAC circuit"
       ]
     ],
-    "permit": "The sign permit for this job went through the City of Houston.",
-    "made": "We designed this sign, prepared the permit drawing, and installed it with our own crew."
+    "permit": "The sign permit for this job went through the City of Houston."
   },
   "jm-food-mart": {
     "service": "channel-letters",
