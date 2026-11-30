@@ -2,8 +2,9 @@
 // /franchise-signage. The B2B buyers who ask "sign contractor for a retail
 // buildout in Houston" rather than "sign shop near me". Every claim here is
 // verified elsewhere on the site (business.js / pricing.js / sign-permits) —
-// NO certifications, bonding, or insurance claims unless the owner confirms
-// them in writing.
+// Credentials are owner-confirmed as of 2026-11-30: licensed Texas electrical
+// sign contractor (checked with TDLR), bonded and insured, owns its lifts and
+// cranes. See CREDENTIALS in data/business.js. No other certifications.
 
 const AUDIENCES = {
   "general-contractors": {
@@ -165,6 +166,236 @@ const AUDIENCES = {
       },
     ],
     portfolioIds: ["nautical-bowls", "slick-city-action-park", "emporium-games"],
+  },
+
+  // Added 2026-11-30: buyer questions ChatGPT answers without us (see
+  // _project/CHATGPT-RANKING-VS-4D-2026-11-30.md). Facts only.
+  "retail-and-office-signs": {
+    "slug": "retail-and-office-signs",
+    "reviewedBy": false,
+    "name": "Retail and Office Buildings",
+    "metaTitle": "Retail and Office Building Signs in Houston",
+    "metaDescription": "Signs for retail stores and office buildings in Houston: storefront letters, monument and lobby signs. Licensed, bonded and insured. Free site survey.",
+    "h1": "Signs for retail stores and office buildings in Houston",
+    "intro": "Storefront letters, the sign at the street, and the lobby sign inside. One licensed Houston company designs, permits, builds, and installs all of it.",
+    "answer": "Houston Sign Crafters designs, builds, permits, and installs signs for retail stores and office buildings across the Houston area. That covers lit channel letters and cabinet signs on the building, monument signs at the entrance, and lobby and suite signs inside. We are a licensed Texas electrical sign contractor, bonded and insured, and we own our lifts and cranes. Every sign is built in our Houston shop, installed by our own crew, and covered by a 5-year warranty.",
+    "pains": [
+      {
+        "h": "Your landlord's sign rules come first",
+        "p": "Most retail centers and office buildings set the letter style, color, size, and mounting in their sign criteria. We read the criteria before we design, and we help with landlord approvals. A sign can pass the city and still be rejected by the property, so we check the lease rules first.",
+        "link": {
+          "href": "/sign-process",
+          "label": "How a sign project works"
+        }
+      },
+      {
+        "h": "One company for the whole building",
+        "p": "A building usually needs more than one sign: the name at the street, the letters on the wall, the lobby sign, and suite signs. We design them together so the colors, type, and finishes match, and you deal with one team and one schedule.",
+        "link": {
+          "href": "/services/interior-signs",
+          "label": "Lobby and interior signs"
+        }
+      },
+      {
+        "h": "Prices you can check before you call",
+        "p": "We publish our ranges. Front-lit channel letters run $3,000 to $15,000 and up, installed. Most single lit storefronts land between $4,000 and $12,000. The price includes fabrication, the permit, and installation.",
+        "link": {
+          "href": "/pricing",
+          "label": "Published price ranges"
+        }
+      },
+      {
+        "h": "A timeline you can plan an opening around",
+        "p": "A channel letter project typically takes 6 to 8 weeks, and the size of the sign does not change that. Tell us your opening date in the first call and we will work the permit and build dates back from it."
+      },
+      {
+        "h": "Licensed, bonded and insured",
+        "p": "Lit signs are electrical work, and Texas licenses the companies that do it. We hold a Texas electrical sign contractor license with a Master Electrician on staff. Property managers and general contractors can ask us for proof of insurance before we start."
+      },
+      {
+        "h": "Our own crew and equipment",
+        "p": "The people who build your sign install it. We own our lifts and cranes, so the install date does not depend on a rental or a subcontractor."
+      }
+    ],
+    "workHeading": "Retail and office signs we built",
+    "portfolioIds": [
+      "ss-perfumes",
+      "parkerjoe",
+      "jbd-jewelry",
+      "kirkwood-tech-center",
+      "atrium-properties",
+      "ad-wright-law-firm"
+    ],
+    "facts": {
+      "heading": "What retail and office signs cost and how long they take",
+      "rows": [
+        [
+          "Non-lit dimensional letters",
+          "$2,000 to $8,000 and up, installed."
+        ],
+        [
+          "Front-lit channel letters",
+          "$3,000 to $15,000 and up, installed. Most single storefronts land between $4,000 and $12,000."
+        ],
+        [
+          "Monument sign at the entrance",
+          "$6,000 to $50,000 and up, installed. Typical timeline 10 to 12 weeks."
+        ],
+        [
+          "Lobby and interior signs",
+          "$200 to $10,000 and up. Installation usually takes about one day."
+        ],
+        [
+          "Channel letter timeline",
+          "6 to 8 weeks. The size of the sign does not change it."
+        ]
+      ],
+      "link": {
+        "href": "/pricing",
+        "label": "See every published range on our pricing page"
+      }
+    },
+    "faqs": [
+      {
+        "q": "What signs does a retail store usually need?",
+        "a": "Most stores need a lit sign on the building, usually channel letters. Many add window graphics for hours and services. If the building sits back from the road, a panel on the center's pylon sign or a monument at the driveway helps drivers find you."
+      },
+      {
+        "q": "What signs does an office building usually need?",
+        "a": "A building name or tenant directory at the street, building letters where the lease allows them, a lobby sign behind the front desk, and suite and room signs inside. We design them as one package so they match."
+      },
+      {
+        "q": "Can you help with my landlord's sign approval?",
+        "a": "Yes. We help with landlord approvals. We read the property's sign criteria, design inside its limits, and prepare the drawing the landlord or property manager needs to sign off."
+      },
+      {
+        "q": "Do you pull the sign permit?",
+        "a": "Yes. We prepare the permit drawings and submit them to the office that covers your address: the City of Houston, the suburb's permit office, or Harris County in unincorporated areas."
+      },
+      {
+        "q": "Are you licensed and insured?",
+        "a": "Yes. We are a licensed Texas electrical sign contractor with a Master Electrician on staff, and we are bonded and insured."
+      },
+      {
+        "q": "How does a project start?",
+        "a": "Send a photo of the building and your logo. We call you to confirm the project is a fit, then come out for a free site survey. After the survey you get a design mockup with an itemized estimate."
+      }
+    ]
+  },
+
+  // Added 2026-11-30: buyer questions ChatGPT answers without us (see
+  // _project/CHATGPT-RANKING-VS-4D-2026-11-30.md). Facts only.
+  "shopping-center-signs": {
+    "slug": "shopping-center-signs",
+    "reviewedBy": false,
+    "name": "Shopping Centers and Multi-Tenant Properties",
+    "metaTitle": "Shopping Center and Multi-Tenant Signs in Houston",
+    "metaDescription": "Shopping center signs in Houston: pylon and monument signs, tenant panels, storefront letters, and repairs. Licensed, bonded and insured, with our own cranes.",
+    "h1": "Shopping center and multi-tenant signs in Houston",
+    "intro": "The pylon at the road, the panels on it, the letters over each door, and the repairs when one goes dark. One licensed company for the whole center.",
+    "answer": "Houston Sign Crafters builds and maintains signs for shopping centers and multi-tenant properties in the Houston area. We build pylon and monument signs, replace tenant panels when a tenant changes, make the storefront letters over each unit, and repair signs that have gone dark. We are a licensed Texas electrical sign contractor, bonded and insured, and we own our lifts and cranes. Our own crew does the installation, and new signs carry a 5-year warranty.",
+    "pains": [
+      {
+        "h": "A new tenant needs a panel",
+        "p": "When a tenant moves in, the panel on the center's pylon or monument has to change. We make the new face to fit the existing cabinet and install it. We built panels for Flying Biscuit Cafe in Magnolia and Mash Dogs & Burgers in Houston."
+      },
+      {
+        "h": "The sign at the road",
+        "p": "A multi-tenant pylon or monument is what pulls drivers into the center. Tall signs need engineering, and each city has its own rules. We prepare the drawings and submit them to the right office.",
+        "link": {
+          "href": "/services/pole-signs",
+          "label": "Pole and pylon signs"
+        }
+      },
+      {
+        "h": "Letters over every door",
+        "p": "Most centers set the letter style, color, and mounting for tenants in their sign criteria. We design each tenant's letters inside those rules, so the center stays consistent.",
+        "link": {
+          "href": "/services/channel-letters",
+          "label": "Channel letter signs"
+        }
+      },
+      {
+        "h": "A sign that has gone dark",
+        "p": "A dark tenant sign makes the whole center look closed. We diagnose the problem on site and give an itemized quote for the fix. We work on signs other companies built.",
+        "link": {
+          "href": "/services/sign-repair",
+          "label": "Sign repair"
+        }
+      },
+      {
+        "h": "Tall signs need the right equipment",
+        "p": "We own our lifts and cranes, and our own crew runs them. A panel change or a repair at height does not wait on a rental."
+      },
+      {
+        "h": "A vendor your insurer will accept",
+        "p": "We are a licensed Texas electrical sign contractor, bonded and insured. Ask us for proof of insurance before work starts."
+      }
+    ],
+    "workHeading": "Shopping center signs we built",
+    "portfolioIds": [
+      "at-home-shopping-center",
+      "turnberry-corner",
+      "flying-biscuit-cafe",
+      "mash-dogs-burgers",
+      "luxe-lash-studio",
+      "soi-brow-threading-salon"
+    ],
+    "facts": {
+      "heading": "What the rules say about tall signs, by city",
+      "rows": [
+        [
+          "City of Houston",
+          "Most sign permits go only to licensed sign contractors. The city's stated processing time is 4 to 11 business days."
+        ],
+        [
+          "Spring and Cypress",
+          "Harris County issues the permit in unincorporated areas. Ground signs 30 feet or taller need engineer-sealed foundation drawings and a hole inspection."
+        ],
+        [
+          "Pasadena",
+          "Pylon and monument signs need a scaled site plan, structural and electrical designs, an elevation drawing, and landscaping. The foundation is inspected before concrete is poured."
+        ],
+        [
+          "Pearland",
+          "The design of every permanent sign must be certified by a professional engineer."
+        ],
+        [
+          "Sugar Land",
+          "Electronic signs and revolving or moving signs are prohibited. Monument sizes are capped by district."
+        ]
+      ],
+      "link": {
+        "href": "/sign-permits",
+        "label": "Sources and links are on our sign permits page"
+      }
+    },
+    "faqs": [
+      {
+        "q": "Can you replace one tenant panel on an existing pylon?",
+        "a": "Yes. We measure the existing cabinet, make a new face to fit, and install it. A panel change is the simplest job on a pylon."
+      },
+      {
+        "q": "Can you build a new multi-tenant pylon or monument?",
+        "a": "Yes. We design it, prepare the engineering where the height or the city requires it, pull the permit, build the cabinet in our Houston shop, and install it with our own cranes."
+      },
+      {
+        "q": "Do you repair signs you did not build?",
+        "a": "Yes. A large share of our repair work is on signs other companies installed. We diagnose on site and quote the fix."
+      },
+      {
+        "q": "Can you write or follow tenant sign criteria?",
+        "a": "We design every tenant sign inside the center's existing criteria. If you manage the property, send us the criteria and we will keep each new sign consistent with it."
+      },
+      {
+        "q": "Are you licensed and insured?",
+        "a": "Yes. We are a licensed Texas electrical sign contractor with a Master Electrician on staff, and we are bonded and insured."
+      },
+      {
+        "q": "Do you work outside Houston?",
+        "a": "Yes. We work across the Houston metro, including Katy, Sugar Land, Cypress, Spring, Pearland, Pasadena, and The Woodlands. We also have local staff in San Antonio and Austin."
+      }
+    ]
   },
 };
 

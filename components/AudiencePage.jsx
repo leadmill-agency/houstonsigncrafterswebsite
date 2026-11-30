@@ -6,11 +6,14 @@ import LeadForm from "@/components/LeadForm";
 import PhoneLink from "@/components/PhoneLink";
 import Faq from "@/components/Faq";
 import ReviewedBy from "@/components/ReviewedBy";
+import TrustFacts from "@/components/TrustFacts";
 
 // Shared template for the buyer-type pages (/general-contractors,
 // /property-managers, /franchise-signage) — data from data/audiences.js.
 export default function AudiencePage({ audience }) {
-  const portfolio = getPortfolio().filter((p) => audience.portfolioIds?.includes(p.id));
+  // Keep the order given in the data file, so the most relevant job leads.
+  const all = getPortfolio();
+  const portfolio = (audience.portfolioIds || []).map((id) => all.find((p) => p.id === id)).filter(Boolean);
 
   const breadcrumbs = {
     "@context": "https://schema.org",
@@ -42,7 +45,11 @@ export default function AudiencePage({ audience }) {
         <div className="answer-block">
           <p>{audience.answer}</p>
         </div>
-        <ReviewedBy />
+        {/* Pages added after 2026-11-25 set reviewedBy: false until the owner
+            decides whether the named-reviewer line stays (he asked for his name
+            off the homepage that day). */}
+        {audience.reviewedBy !== false && <ReviewedBy />}
+        <TrustFacts className="mt-8" />
       </section>
 
       <section className="bg-cloud">
@@ -69,24 +76,53 @@ export default function AudiencePage({ audience }) {
 
       {portfolio.length > 0 && (
         <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
-          <h2 className="text-3xl font-bold text-ink">Relevant work</h2>
-          <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-3">
+          <h2 className="text-3xl font-bold text-ink">{audience.workHeading || "Relevant work"}</h2>
+          <div className="mt-8 grid grid-cols-1 gap-x-5 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
             {portfolio.map((p) => (
-              <div key={p.id} className="img-outline relative aspect-[4/3] overflow-hidden rounded-sm bg-cloud">
-                <Image
-                  src={p.imageSrc}
-                  alt={`${p.signType} for ${p.title}`}
-                  fill
-                  sizes="(max-width: 640px) 100vw, 33vw"
-                  className="object-cover"
-                  style={p.objectPosition ? { objectPosition: p.objectPosition } : undefined}
-                />
-              </div>
+              <figure key={p.id}>
+                <div className="relative aspect-[4/3] overflow-hidden rounded-sm bg-cloud">
+                  <Image
+                    src={p.imageSrc}
+                    alt={`${p.signType} for ${p.title} in ${p.location}`}
+                    fill
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    className="object-cover"
+                    style={p.objectPosition ? { objectPosition: p.objectPosition } : undefined}
+                  />
+                </div>
+                <figcaption className="mt-3">
+                  <span className="block font-semibold text-ink">{p.title}</span>
+                  <span className="block text-sm text-steel">{p.signType} · {p.location}</span>
+                </figcaption>
+              </figure>
             ))}
           </div>
-          <Link href="/portfolio" className="mt-5 inline-block font-semibold text-signal-600 hover:underline">
-            See the full portfolio →
+          <Link href="/portfolio" className="mt-8 inline-block font-semibold text-signal-600 underline underline-offset-2 hover:text-ink">
+            See the full portfolio
           </Link>
+        </section>
+      )}
+
+      {audience.facts && (
+        <section className="mx-auto max-w-4xl px-4 pb-14 sm:px-6">
+          <h2 className="text-3xl font-bold text-ink">{audience.facts.heading}</h2>
+          <table className="mt-6 w-full border-collapse text-left text-[15px]">
+            <tbody>
+              {audience.facts.rows.map(([label, value]) => (
+                <tr key={label} className="block border-b border-fog py-3 align-top sm:table-row sm:py-0">
+                  <th scope="row" className="block pr-5 font-semibold text-ink sm:table-cell sm:w-[34%] sm:py-3">{label}</th>
+                  <td className="block pt-1 leading-relaxed text-steel sm:table-cell sm:py-3">{value}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          {audience.facts.link && (
+            <p className="mt-4 text-sm text-steel">
+              <Link href={audience.facts.link.href} className="font-medium text-signal-600 underline underline-offset-2 hover:text-ink">
+                {audience.facts.link.label}
+              </Link>
+            </p>
+          )}
         </section>
       )}
 

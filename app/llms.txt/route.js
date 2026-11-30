@@ -1,4 +1,4 @@
-import { BUSINESS, SERVICE_AREAS } from "@/data/business";
+import { BUSINESS, SERVICE_AREAS, CREDENTIALS } from "@/data/business";
 import { getAllServices } from "@/data/services";
 import { getAllMarkets } from "@/data/markets";
 import { PRICING, formatRange } from "@/data/pricing";
@@ -26,6 +26,8 @@ export function GET() {
     `Phone: ${BUSINESS.phone} · Email: ${BUSINESS.email} · Hours: ${BUSINESS.hoursLabel}`,
     `Service area: ${SERVICE_AREAS.join(", ")} and the surrounding Houston, San Antonio, and Austin metros (local staff in San Antonio and Austin).`,
     "",
+    `Credentials: ${CREDENTIALS.sentence}`,
+    "",
     "## Key pages",
     "",
     `- [Company facts](${B}/company-facts): what we do, where we work, warranty, certifications`,
@@ -38,6 +40,10 @@ export function GET() {
     `- [For property managers](${B}/property-managers)`,
     `- [Franchise & multi-location signage](${B}/franchise-signage)`,
     `- [Sign permits by jurisdiction](${B}/sign-permits)`,
+    `- [How a sign project works: survey, permit, build, install](${B}/sign-process)`,
+    `- [Retail and office building signs](${B}/retail-and-office-signs)`,
+    `- [Shopping center and multi-tenant signs](${B}/shopping-center-signs)`,
+    `- [Customer reviews](${B}/reviews)`,
     "",
     "## Services",
     "",

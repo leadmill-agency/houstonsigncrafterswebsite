@@ -180,7 +180,7 @@ const SERVICES = {
         },
         {
           "who": "Retail stores in shopping centers",
-          "body": "Most centers set the letter style, color, and mounting in their sign criteria. We design inside those rules. S.S. Perfumes and Hemp Social are recent retail builds."
+          "body": "Most centers set the letter style, color, and mounting in their sign criteria. We design inside those rules. S.S. Perfumes and Hemp Social are recent retail builds. See [retail and office building signs](/retail-and-office-signs)."
         },
         {
           "who": "Medical and dental offices",
@@ -706,7 +706,7 @@ const SERVICES = {
         {
           "name": "Multi-tenant pylon",
           "id": "at-home-shopping-center",
-          "body": "One tall structure that carries every tenant's panel. It is the sign that pulls drivers into a shopping center."
+          "body": "One tall structure that carries every tenant's panel. It is the sign that pulls drivers into a shopping center. See [shopping center signs](/shopping-center-signs)."
         },
         {
           "name": "Single-business pylon cabinet",

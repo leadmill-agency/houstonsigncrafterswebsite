@@ -1,66 +1,109 @@
-import { getAllServices } from "@/data/services";
+import Link from "next/link";
+import { CREDENTIALS } from "@/data/business";
 import CTASection from "@/components/CTASection";
+import TrustFacts from "@/components/TrustFacts";
 
 export const metadata = {
   title: "About Us",
   description:
-    "Houston Sign Crafters is a local custom sign company handling design, fabrication, permitting, and installation in-house. Quality signage, fast quotes.",
+    "Houston Sign Crafters is a locally owned Houston sign company. Licensed Texas electrical sign contractor, bonded and insured, with our own shop, crew, lifts and cranes.",
   alternates: { canonical: "/about" },
 };
 
-const DIFFERENTIATORS = [
-  { icon: "pencil", title: "In-house design", body: "Our designers create your sign and show you a mockup before anything is built." },
-  { icon: "bolt", title: "Built to last", body: "UL-listed fabrication and weather-rated materials made for the Gulf Coast climate." },
-  { icon: "shield", title: "Permits handled", body: "We manage City of Houston permitting and landlord criteria so installs pass the first time." },
-  { icon: "check", title: "Licensed installation", body: "Our own licensed crews install your sign safely and correctly. No subcontractor guesswork." },
+// Facts on this page are owner-confirmed (CREDENTIALS in data/business.js) or
+// already published elsewhere on the site. The owner is not named here.
+const FACTS = [
+  ["What we are", "A locally owned sign company in Houston, Texas. We design, build, permit, and install commercial signs."],
+  ["Licensed", "Texas electrical sign contractor, licensed by the Texas Department of Licensing and Regulation (TDLR), with a Master Electrician on staff."],
+  ["Bonded and insured", "Yes. Ask us for proof of insurance before work starts."],
+  ["Our shop", "1359 E 40th St, Houston, TX 77022. Signs are cut, bent, wired, and painted here."],
+  ["Our crew and equipment", "Our own crew installs every sign. We own our lifts and cranes."],
+  ["Built to", "UL-certified fabrication for lit signs."],
+  ["Warranty", "5 years on materials and workmanship, lighting included."],
+  ["Where we work", "The Houston metro, with local staff in San Antonio and Austin."],
 ];
 
 export default function AboutPage() {
-  const services = getAllServices();
   return (
     <main>
-      <section className="bg-cloud">
-        <div className="mx-auto max-w-4xl px-4 py-14 text-center sm:px-6">
-          <h1 className="text-4xl font-bold text-ink">About Houston Sign Crafters</h1>
-          <p className="mx-auto mt-4 max-w-2xl text-steel">
-            We're a Houston-based custom sign company that handles everything under one roof:
-            design, fabrication, permitting, and licensed installation. Business owners get a
-            professional sign without juggling multiple vendors.
+      <section className="bg-ink text-white">
+        <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:py-16">
+          <h1 className="max-w-3xl text-3xl font-bold leading-tight sm:text-4xl lg:text-5xl">
+            A locally owned Houston sign company
+          </h1>
+          <p className="mt-4 max-w-2xl text-lg text-white/80">
+            We design, build, permit, and install commercial signs with our own people, in our own
+            shop, using our own equipment.
           </p>
         </div>
       </section>
 
-      <section className="mx-auto max-w-3xl px-4 py-14 sm:px-6">
-        <div className="prose-content">
-          <h2>Signage, done right and done locally</h2>
+      <section className="mx-auto max-w-3xl px-4 py-12 sm:px-6">
+        <div className="answer-block">
+          <p>{CREDENTIALS.sentence} Every sign we make is built in our Houston shop and carries a 5-year warranty.</p>
+        </div>
+        <TrustFacts className="mt-8" />
+
+        <div className="prose-content mt-12">
+          <h2>Who you deal with</h2>
           <p>
-            From storefront channel letters and monument signs to vehicle wraps, wall graphics,
-            banners, and event signage, we help Houston businesses stand out with high-quality
-            custom signs. Because we manage the entire process in-house, we can move quickly.
-            Most projects are quoted within one business day, and we stand behind our work with a
-            5-year warranty on materials and workmanship.
+            When you call, a sign maker answers. Most days that is our owner. The same people who
+            quote your job design it, build it, and install it, so nothing gets lost between a
+            salesperson and a shop.
           </p>
+
+          <h2>What we make</h2>
           <p>
-            We also handle the parts most business owners dread: pulling City of Houston permits,
-            confirming landlord sign criteria, and making sure every install meets code and passes
-            inspection. When you have a tight deadline, like a grand opening, a lease requirement, or an
-            event, tell us, and we'll be honest about what we can deliver.
+            Our work is exterior business signage:{" "}
+            <Link href="/services/channel-letters">channel letter signs</Link>,{" "}
+            <Link href="/services/storefront-signs">storefront signs</Link>,{" "}
+            <Link href="/services/monument-signs">monument signs</Link>, and{" "}
+            <Link href="/services/pole-signs">pole and pylon signs</Link>. We also build{" "}
+            <Link href="/services/interior-signs">lobby and interior signs</Link> and{" "}
+            <Link href="/services/awnings-canopies">commercial awnings and canopies</Link>, and we{" "}
+            <Link href="/services/sign-repair">repair signs</Link>, including ones other companies
+            built.
+          </p>
+
+          <h2>How we work</h2>
+          <p>
+            We call you to confirm the project is a fit, then come out for a free site survey.
+            After the survey you get a design mockup on a photo of your building, with an itemized
+            estimate. We help with your landlord&apos;s approval, pull the permit, build the sign, and
+            install it. The full walk-through is on our{" "}
+            <Link href="/sign-process">sign process page</Link>.
+          </p>
+
+          <h2>Why being licensed matters</h2>
+          <p>
+            A lit sign is electrical work. Texas licenses the companies that wire and install
+            electric signs, and in the City of Houston most sign permits are issued only to licensed
+            sign contractors. Hiring a licensed, bonded and insured company protects you if
+            something goes wrong on your property.
           </p>
         </div>
+      </section>
 
-        <div className="mt-10 grid gap-5 sm:grid-cols-2">
-          {DIFFERENTIATORS.map((d) => (
-            <div key={d.title} className="rounded-sm bg-white p-5">
-              <h3 className="font-semibold text-ink">{d.title}</h3>
-              <p className="mt-1 text-sm text-steel">{d.body}</p>
-            </div>
-          ))}
+      <section className="bg-cloud">
+        <div className="mx-auto max-w-4xl px-4 py-14 sm:px-6">
+          <h2 className="text-3xl font-bold text-ink">The facts</h2>
+          <table className="mt-6 w-full border-collapse text-left text-[15px]">
+            <tbody>
+              {FACTS.map(([label, value]) => (
+                <tr key={label} className="block border-b border-fog py-3 align-top sm:table-row sm:py-0">
+                  <th scope="row" className="block pr-5 font-semibold text-ink sm:table-cell sm:w-[30%] sm:py-3">{label}</th>
+                  <td className="block pt-1 leading-relaxed text-steel sm:table-cell sm:py-3">{value}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <p className="mt-6 text-steel">
+            See what customers say on our{" "}
+            <Link href="/reviews" className="font-medium text-signal-600 underline underline-offset-2 hover:text-ink">reviews page</Link>
+            , and the work itself in our{" "}
+            <Link href="/portfolio" className="font-medium text-signal-600 underline underline-offset-2 hover:text-ink">portfolio</Link>.
+          </p>
         </div>
-
-        <p className="mt-10 text-steel">
-          We make {services.map((s) => s.shortName.toLowerCase()).join(", ")}, and more. Whatever
-          your business needs to get noticed, we can design and build it.
-        </p>
       </section>
 
       <CTASection />

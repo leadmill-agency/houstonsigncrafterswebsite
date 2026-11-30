@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { BUSINESS } from "@/data/business";
 import { TESTIMONIALS } from "@/data/testimonials";
 
@@ -61,6 +62,11 @@ export default function Testimonials({ limit = 6, heading = "What Houston busine
             ))}
           </div>
         </div>
+        <p className="mt-8">
+          <Link href="/reviews" className="font-semibold text-signal-600 underline underline-offset-2 hover:text-ink">
+            Read more reviews
+          </Link>
+        </p>
       </div>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
     </section>

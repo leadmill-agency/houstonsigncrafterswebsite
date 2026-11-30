@@ -13,6 +13,7 @@ import CostCallout from "@/components/CostCallout";
 import ReviewedBy from "@/components/ReviewedBy";
 import FoldedSections from "@/components/FoldedSections";
 import RichText from "@/components/RichText";
+import TrustFacts from "@/components/TrustFacts";
 import { getPricingRow } from "@/data/pricing";
 
 export function generateStaticParams() {
@@ -164,6 +165,7 @@ export default async function ServicePage({ params }) {
                 <PhoneLink className="btn btn-primary btn-lg" label={`Call ${BUSINESS.phone}`} />
               </div>
               <OfferBadge tone="dark" className="mt-5" />
+              <TrustFacts tone="dark" limit={3} className="mt-6" />
             </div>
             <div className="w-full">
               <LeadForm kind="quote" submitLabel="Get My Free Quote" messageLabel={`Tell us about your ${s.shortName.toLowerCase()} project`} heading="Free design mockup in 1 business day" subheading="After a free site survey, you get mockups with your sign's dimensions and a quote within one business day." compact />

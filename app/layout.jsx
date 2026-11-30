@@ -10,7 +10,7 @@ import RB2B from "@/components/RB2B";
 import { GTMHead, GTMBody } from "@/components/GTM";
 import AttributionCapture from "@/components/AttributionCapture";
 import OpenAIPixel from "@/components/OpenAIPixel";
-import { BUSINESS, SERVICE_AREAS, REVIEWER } from "@/data/business";
+import { BUSINESS, SERVICE_AREAS, REVIEWER, CREDENTIALS } from "@/data/business";
 
 // Oswald = condensed, signage-style display face for headlines (reads like
 // fabricated channel lettering). Public Sans = sturdy, plain-spoken body grotesk.
@@ -64,7 +64,7 @@ export default function RootLayout({ children }) {
     image: `${BUSINESS.url}/logo.png`,
     logo: `${BUSINESS.url}/logo.png`,
     description:
-      "Custom sign company in Houston, TX: channel letters, monument signs, vehicle wraps, and banners, with in-house design, permitting, and installation.",
+      "Custom sign company in Houston, TX: channel letters, storefront, monument, and pylon signs, with in-house design, permitting, fabrication, and installation. Licensed Texas electrical sign contractor, bonded and insured.",
     telephone: BUSINESS.phoneHref.replace("tel:", ""),
     email: BUSINESS.email,
     priceRange: BUSINESS.priceRange,
@@ -79,6 +79,14 @@ export default function RootLayout({ children }) {
     areaServed: SERVICE_AREAS.map((name) => ({ "@type": "City", name })),
     sameAs: BUSINESS.sameAs,
     founder: { "@id": REVIEWER.id },
+    // State licence, checked against TDLR's public search (data/business.js CREDENTIALS).
+    hasCredential: {
+      "@type": "EducationalOccupationalCredential",
+      credentialCategory: "license",
+      name: `${CREDENTIALS.license.name} License`,
+      recognizedBy: { "@type": "GovernmentOrganization", name: CREDENTIALS.license.authority },
+      ...(CREDENTIALS.license.number && { identifier: CREDENTIALS.license.number }),
+    },
     ...(BUSINESS.reviews?.rating
       ? {
           aggregateRating: {

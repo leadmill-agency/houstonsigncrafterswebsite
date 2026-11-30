@@ -227,7 +227,9 @@ export default function SignPermitsPage() {
           to the right office above, and install after approval.
         </p>
         <p className="mt-3 max-w-2xl leading-relaxed text-steel">
-          The permit package depends on the sign. See what goes into{" "}
+          The permit is one stage of the job. Our{" "}
+          <Link href="/sign-process" className="font-medium text-ink underline decoration-fog underline-offset-2 hover:decoration-signal">sign process page</Link>{" "}
+          shows every stage and who handles it. The permit package depends on the sign. See what goes into{" "}
           <Link href="/services/channel-letters" className="font-medium text-ink underline decoration-fog underline-offset-2 hover:decoration-signal">channel letter signs</Link>,{" "}
           <Link href="/services/monument-signs" className="font-medium text-ink underline decoration-fog underline-offset-2 hover:decoration-signal">monument signs</Link>, and{" "}
           <Link href="/services/pole-signs" className="font-medium text-ink underline decoration-fog underline-offset-2 hover:decoration-signal">pole and pylon signs</Link>.

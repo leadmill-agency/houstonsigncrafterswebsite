@@ -14,6 +14,7 @@ import { PRICING, formatRange } from "@/data/pricing";
 import Faq from "@/components/Faq";
 import Testimonials from "@/components/Testimonials";
 import PORTFOLIO from "@/data/portfolio";
+import TrustFacts from "@/components/TrustFacts";
 
 // Hero + closing band use real HSC installs, not stock (design critique
 // 2026-10-08: the stock welding shot was darkened into a navy wash and the
@@ -40,7 +41,6 @@ const STEPS = [
 // Inline text links inside body copy on light backgrounds.
 const inlineLink = "font-medium text-ink underline decoration-fog underline-offset-2 hover:decoration-signal";
 
-const PROOF = ["UL-certified fabrication", "Our own install crew", "Permits handled in-house", "5-year warranty"];
 
 export default function HomePage() {
   const markets = getAllMarkets();
@@ -156,14 +156,7 @@ export default function HomePage() {
             <h3 className="mt-10 text-2xl font-bold leading-tight text-ink sm:text-3xl">Most “sign companies” send the work out. We don't.</h3>
             <p className="mt-3 text-lg leading-relaxed text-steel">A lot of shops are really just middlemen. They take your logo, email it to a wholesale factory a few states away, and show up weeks later to bolt on whatever comes off the truck.</p>
             <p className="mt-3 text-lg leading-relaxed text-steel">We're an actual shop. The cutting, welding, wiring, painting, and printing all happen here in Houston, done by the same people who answer your call and climb the ladder on install day. If something's off, there's nobody to point at but us. That's the point.</p>
-            <div className="mt-7 flex flex-wrap gap-x-7 gap-y-3">
-              {PROOF.map((p) => (
-                <span key={p} className="inline-flex items-center gap-2.5 font-display text-sm font-semibold text-ink">
-                  <span className="h-2.5 w-2.5 bg-ink" aria-hidden="true" />
-                  {p}
-                </span>
-              ))}
-            </div>
+            <TrustFacts className="mt-7" />
             <div className="mt-8 flex flex-wrap gap-3">
               <PhoneLink className="btn btn-primary" label={`Call ${BUSINESS.phone}`} />
             </div>
@@ -289,7 +282,10 @@ export default function HomePage() {
         <div className="mx-auto grid max-w-6xl gap-10 px-4 py-20 sm:px-6 lg:grid-cols-[1fr_0.8fr] lg:gap-16">
           <div>
             <h2 className="text-4xl font-bold text-ink sm:text-5xl">How a sign gets made</h2>
-            <p className="mt-2 max-w-xl text-steel">No mystery, no runaround. Here's the whole thing.</p>
+            <p className="mt-2 max-w-xl text-steel">
+              No mystery, no runaround. Here&apos;s the whole thing. For who handles each stage, see{" "}
+              <Link href="/sign-process" className={inlineLink}>how a sign project works</Link>.
+            </p>
             <ol className="mt-10 border-l-2 border-ink/15">
               {STEPS.map((s) => (
                 <li key={s.title} className="relative pb-9 pl-8 last:pb-0">

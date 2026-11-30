@@ -126,6 +126,41 @@ export const SERVICE_AREAS = [
   "Pflugerville, TX",
 ];
 
+// Credentials (owner-confirmed 2026-11-30, licence checked against the state
+// the same day). These are the hard, checkable facts buyers and AI assistants
+// look for; ChatGPT was repeating a competitor's version of them and had none
+// of ours to repeat.
+//   - Licence: TDLR public search shows IMEX ENTERPRISES LLC at our address,
+//     Electrical Sign Contractor, status Active, first issued 2025-03-31,
+//     expires 2027-03-31. Re-check before that date.
+//   - `number` and `legalEntity` stay null until the owner says to print them
+//     (house rule). Fill them in here and they appear wherever credentials do.
+//   - Bonded and insured, and owning our lifts and cranes: owner, in writing.
+// The company started in 2025. That is not printed as a selling point.
+export const CREDENTIALS = {
+  license: {
+    name: "Texas Electrical Sign Contractor",
+    authority: "Texas Department of Licensing and Regulation",
+    authorityShort: "TDLR",
+    number: null,
+    legalEntity: null,
+    verified: "2026-11-30",
+    expires: "2027-03-31",
+  },
+  // Short labels for trust rows. Order = what a commercial buyer checks first.
+  points: [
+    "Licensed Texas electrical sign contractor",
+    "Bonded and insured",
+    "We own our lifts and cranes",
+    "UL-certified fabrication",
+    "Our own install crew",
+    "5-year warranty",
+  ],
+  // One sentence for footers and page intros.
+  sentence:
+    "Houston Sign Crafters is a licensed Texas electrical sign contractor (TDLR), bonded and insured, with a Master Electrician on staff. We own our lifts and cranes, and our own crew installs every sign.",
+};
+
 export default BUSINESS;
 
 // Named reviewer for every money page and article (AI-search playbook Section 2:

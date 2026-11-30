@@ -35,6 +35,10 @@ export default function sitemap() {
     { url: `${BASE}/general-contractors`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE}/property-managers`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE}/franchise-signage`, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE}/retail-and-office-signs`, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE}/shopping-center-signs`, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE}/sign-process`, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE}/reviews`, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE}/privacy`, changeFrequency: "yearly", priority: 0.3 },
     { url: `${BASE}/terms`, changeFrequency: "yearly", priority: 0.3 },
   ];

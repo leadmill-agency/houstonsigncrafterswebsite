@@ -18,6 +18,9 @@ export default function Footer() {
           <div>
             <Image src="/logo-dark.png" alt="Houston Sign Crafters" width={1336} height={271} className="h-9 w-auto" />
             <p className="mt-3 text-sm leading-relaxed">{BUSINESS.tagline}</p>
+            <p className="mt-3 text-sm leading-relaxed text-white/60">
+              Licensed Texas electrical sign contractor (TDLR). Bonded and insured.
+            </p>
             <p className="mt-4 text-sm">
               <a href={BUSINESS.phoneHref} className="font-semibold text-white hover:text-signal">
                 {BUSINESS.phone}
@@ -56,6 +59,10 @@ export default function Footer() {
             <div className="text-xs font-semibold text-white/60">Company</div>
             <ul className="mt-4 space-y-2 text-sm">
               <li><Link href="/about" className="hover:text-white">About Us</Link></li>
+              <li><Link href="/sign-process" className="hover:text-white">How a Sign Project Works</Link></li>
+              <li><Link href="/reviews" className="hover:text-white">Reviews</Link></li>
+              <li><Link href="/retail-and-office-signs" className="hover:text-white">Retail and Office Signs</Link></li>
+              <li><Link href="/shopping-center-signs" className="hover:text-white">Shopping Center Signs</Link></li>
               <li><Link href="/general-contractors" className="hover:text-white">For General Contractors</Link></li>
               <li><Link href="/property-managers" className="hover:text-white">For Property Managers</Link></li>
               <li><Link href="/franchise-signage" className="hover:text-white">For Franchises</Link></li>
