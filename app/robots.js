@@ -1,7 +1,11 @@
 import { BUSINESS } from "@/data/business";
 
-// /lp/ campaign pages are noindex; also keep crawlers out of internals.
-const DISALLOW = ["/api/", "/_next/", "/lp/"];
+// /lp/ campaign pages are noindex, and /api/ is not content.
+// Do NOT add /_next/ here. It holds the site's CSS, JavaScript and fonts, and
+// every photo is served from /_next/image. Blocking it (as this file did until
+// 2026-11-30) stops Google from rendering the pages properly and from crawling
+// any image on the site; Search Console reported it as "Blocked by robots.txt".
+const DISALLOW = ["/api/", "/lp/"];
 
 // AI retrieval crawlers, explicitly allowed. Being cited by AI assistants
 // requires the SEARCH crawlers (OAI-SearchBot, Claude-SearchBot,
