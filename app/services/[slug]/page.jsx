@@ -14,6 +14,8 @@ import ReviewedBy from "@/components/ReviewedBy";
 import FoldedSections from "@/components/FoldedSections";
 import RichText from "@/components/RichText";
 import TrustFacts from "@/components/TrustFacts";
+import FactsTable from "@/components/FactsTable";
+import JobTitle from "@/components/JobTitle";
 import { getPricingRow } from "@/data/pricing";
 
 export function generateStaticParams() {
@@ -37,39 +39,6 @@ export async function generateMetadata({ params }) {
   };
 }
 
-// A plain facts table. Row rules are the only lines on these pages on purpose:
-// a table needs them to be read across.
-function FactsTable({ columns, rows }) {
-  const wide = rows[0].length > 2;
-  return (
-    <table className="mt-6 w-full border-collapse text-left text-[15px]">
-      {columns && (
-        <thead className="hidden sm:table-header-group">
-          <tr className="border-b-2 border-ink">
-            {columns.map((c, i) => (
-              <th key={i} scope="col" className="py-2.5 pr-5 font-semibold text-ink">{c}</th>
-            ))}
-          </tr>
-        </thead>
-      )}
-      <tbody>
-        {rows.map((r) => (
-          // On a phone each row stacks: label, then its cells underneath.
-          <tr key={r[0]} className="block border-b border-fog py-3 align-top sm:table-row sm:py-0">
-            <th scope="row" className={`block pr-5 font-semibold text-ink sm:table-cell sm:py-3 ${wide ? "" : "sm:w-[34%]"}`}>{r[0]}</th>
-            {r.slice(1).map((cell, i) => (
-              <td key={i} className={`block pr-5 pt-1 leading-relaxed text-steel sm:table-cell sm:py-3 ${wide && i === 0 ? "font-medium text-ink sm:whitespace-nowrap" : ""}`}>
-                {/* The column name comes back as a prefix when the header row is hidden. */}
-                {columns && wide && i > 0 && columns[i + 1] && <span className="font-medium text-ink sm:hidden">{columns[i + 1]}: </span>}
-                {cell}
-              </td>
-            ))}
-          </tr>
-        ))}
-      </tbody>
-    </table>
-  );
-}
 
 // Small print under a table. Accepts [label](/path) links.
 const linked = "[&_a]:font-medium [&_a]:text-signal-600 [&_a]:underline [&_a]:underline-offset-2";
@@ -240,7 +209,7 @@ export default async function ServicePage({ params }) {
                     />
                   </div>
                   <figcaption className="mt-3">
-                    <span className="block font-semibold text-ink">{p.title}</span>
+                    <JobTitle job={p} />
                     <span className="block text-sm text-steel">{p.signType} · {p.location}</span>
                     {p.fact && <span className="mt-1.5 block text-sm leading-relaxed text-carbon">{p.fact}</span>}
                   </figcaption>

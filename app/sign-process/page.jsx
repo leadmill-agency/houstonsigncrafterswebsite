@@ -83,7 +83,7 @@ const FAQS = [
   },
   {
     q: "How long does the whole project take?",
-    a: "A channel letter project typically takes 6 to 8 weeks, and a monument sign 10 to 12 weeks. The size of the sign does not change the timeline.",
+    a: "We install 4 to 5 weeks after the permit is approved. Counting the permit wait, a channel letter project typically takes 6 to 8 weeks from approved design, and a monument sign 10 to 12 weeks. The size of the sign does not change the timeline.",
   },
   {
     q: "Do you use subcontractors to install?",
@@ -191,6 +191,7 @@ export default function SignProcessPage() {
           <table className="mt-6 w-full border-collapse text-left text-[15px]">
             <tbody>
               {[
+                ["Permit approval to install", "4 to 5 weeks. We build the sign in our shop during this time."],
                 ["Channel letters and storefront signs", `${letters.timeline.replace("–", " to ")}, from approved design to installation.`],
                 ["Monument signs", `${monument.timeline.replace("–", " to ")}, including engineering where the sign needs it.`],
                 ["City of Houston permit", "4 to 11 business days is the city's stated processing time."],

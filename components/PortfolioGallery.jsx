@@ -1,7 +1,10 @@
 import Image from "next/image";
+import Link from "next/link";
 import { getPortfolio } from "@/data/portfolio";
+import { getCase } from "@/data/case-studies";
 
-// Image-only gallery: no captions, no click action.
+// Image-only gallery with no captions. In the default grid a photo links to
+// the job's own page when one exists (data/case-studies.js).
 // Default: uniform 4:3 tiles from the portfolio (pass `limit` for a subset).
 // `masonry` + `items` ([{ src, alt, w, h }]): CSS-columns masonry where every
 // image keeps its own aspect ratio, used by the long homepage gallery
@@ -54,8 +57,8 @@ export default function PortfolioGallery({ limit, items, masonry = false, featur
   const list = limit ? getPortfolio().slice(0, limit) : getPortfolio();
   return (
     <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-3 lg:grid-cols-4">
-      {list.map((p) => (
-        <div key={p.id} className="img-outline group relative aspect-[4/3] overflow-hidden rounded-sm bg-cloud">
+      {list.map((p) => {
+        const photo = (
           <Image
             src={p.imageSrc}
             alt={p.location ? `${p.signType} for ${p.title} in ${p.location}` : `${p.signType} for ${p.title}`}
@@ -64,8 +67,16 @@ export default function PortfolioGallery({ limit, items, masonry = false, featur
             className="object-cover transition-transform duration-300 group-hover:scale-[1.04]"
             style={p.objectPosition ? { objectPosition: p.objectPosition } : undefined}
           />
-        </div>
-      ))}
+        );
+        const tile = "img-outline group relative block aspect-[4/3] overflow-hidden rounded-sm bg-cloud";
+        return getCase(p.id) ? (
+          <Link key={p.id} href={`/portfolio/${p.id}`} className={tile} aria-label={`${p.title}: ${p.signType} in ${p.location}`}>
+            {photo}
+          </Link>
+        ) : (
+          <div key={p.id} className={tile}>{photo}</div>
+        );
+      })}
     </div>
   );
 }

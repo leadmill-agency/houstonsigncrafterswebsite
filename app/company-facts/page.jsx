@@ -73,6 +73,7 @@ export default function CompanyFactsPage() {
               ["Warranty", "5-year warranty on our signs"],
               ["Electrical", "UL-certified illuminated signage"],
               ["Quote turnaround", "Free written quote within one business day"],
+              ["Install turnaround", "4 to 5 weeks after the permit is approved"],
             ]}
           />
         </div>

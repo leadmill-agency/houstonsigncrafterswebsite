@@ -7,6 +7,7 @@ import PhoneLink from "@/components/PhoneLink";
 import Faq from "@/components/Faq";
 import ReviewedBy from "@/components/ReviewedBy";
 import TrustFacts from "@/components/TrustFacts";
+import JobTitle from "@/components/JobTitle";
 
 // Shared template for the buyer-type pages (/general-contractors,
 // /property-managers, /franchise-signage) — data from data/audiences.js.
@@ -88,7 +89,7 @@ export default function AudiencePage({ audience }) {
                   />
                 </div>
                 <figcaption className="mt-3">
-                  <span className="block font-semibold text-ink">{p.title}</span>
+                  <JobTitle job={p} />
                   <span className="block text-sm text-steel">{p.signType} · {p.location}</span>
                 </figcaption>
               </figure>

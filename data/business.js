@@ -155,6 +155,7 @@ export const CREDENTIALS = {
     "Texas electrical sign contractor, TDLR license #19244",
     "Bonded and insured",
     "Family-owned in Houston",
+    "Installed 4 to 5 weeks after permit approval",
     "We own our lifts and cranes",
     "UL-certified fabrication",
     "Our own install crew",
@@ -166,6 +167,17 @@ export const CREDENTIALS = {
   // Footer line, on every page.
   footer:
     "Texas Electrical Sign Contractor license #19244 (TDLR). Bonded and insured. Houston Sign Crafters is operated by IMEX Enterprises LLC.",
+};
+
+// Turnaround (owner, in writing, 2026-11-30: "we install in 4 to 5 weeks after
+// permit approved"). The clock starts when the permit is approved, not at the
+// deposit. With the permit wait in front of it, this lines up with the 6 to 8
+// weeks from approved design that data/pricing.js gives for channel letters.
+// The owner also calls this the fastest turnaround in Houston. That comparison
+// is NOT published: no competitor publishes a number to compare against.
+export const TURNAROUND = {
+  afterPermit: "4 to 5 weeks",
+  sentence: "We install your sign 4 to 5 weeks after the permit is approved.",
 };
 
 export default BUSINESS;

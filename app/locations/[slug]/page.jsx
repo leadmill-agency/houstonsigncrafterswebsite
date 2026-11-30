@@ -11,6 +11,7 @@ import Faq from "@/components/Faq";
 import ReviewedBy from "@/components/ReviewedBy";
 import FoldedSections from "@/components/FoldedSections";
 import PORTFOLIO from "@/data/portfolio";
+import JobTitle from "@/components/JobTitle";
 
 // Cities that have their own channel-letter guide. The location page links to
 // it so the guide is not an orphan (The Woodlands guide had no inbound links).
@@ -136,7 +137,7 @@ export default async function LocationPage({ params }) {
                     />
                   </div>
                   <figcaption className="px-4 py-3">
-                    <span className="block font-semibold text-ink">{p.title}</span>
+                    <JobTitle job={p} />
                     <span className="block text-sm text-steel">{p.signType} · {p.location}</span>
                   </figcaption>
                 </figure>

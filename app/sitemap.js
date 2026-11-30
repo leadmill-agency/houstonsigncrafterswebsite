@@ -3,6 +3,7 @@ import { getServiceSlugs } from "@/data/services";
 import { getMarketSlugs } from "@/data/markets";
 import { getGuideSlugs } from "@/data/guides";
 import { getAllPosts } from "@/lib/blog";
+import { getCaseSlugs } from "@/data/case-studies";
 
 const BASE = BUSINESS.url;
 
@@ -55,6 +56,13 @@ export default function sitemap() {
     priority: 0.8,
   }));
 
+  // One page per completed job that has permit-drawing facts.
+  const jobs = getCaseSlugs().map((slug) => ({
+    url: `${BASE}/portfolio/${slug}`,
+    changeFrequency: "yearly",
+    priority: 0.6,
+  }));
+
   const guides = getGuideSlugs().map((slug) => ({
     url: `${BASE}/guides/${slug}`,
     changeFrequency: "yearly",
@@ -73,6 +81,7 @@ export default function sitemap() {
     ...services.map((e) => ({ ...e, lastModified: now })),
     ...locations.map((e) => ({ ...e, lastModified: now })),
     ...guides.map((e) => ({ ...e, lastModified: now })),
+    ...jobs.map((e) => ({ ...e, lastModified: now })),
     ...posts,
   ];
 }

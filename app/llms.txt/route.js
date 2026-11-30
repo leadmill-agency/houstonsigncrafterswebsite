@@ -1,8 +1,10 @@
-import { BUSINESS, SERVICE_AREAS, CREDENTIALS } from "@/data/business";
+import { BUSINESS, SERVICE_AREAS, CREDENTIALS, TURNAROUND } from "@/data/business";
 import { getAllServices } from "@/data/services";
 import { getAllMarkets } from "@/data/markets";
 import { PRICING, formatRange } from "@/data/pricing";
 import { getAllPosts } from "@/lib/blog";
+import { getPortfolio } from "@/data/portfolio";
+import { getCase } from "@/data/case-studies";
 
 // llms.txt — a concise, markdown site map for AI systems, generated from the
 // same data files as the pages so it can never drift. (Evidence on llms.txt
@@ -17,6 +19,7 @@ export function GET() {
   const posts = getAllPosts();
   const B = BUSINESS.url;
 
+  const jobs = getPortfolio().filter((p) => getCase(p.id));
   const lines = [
     `# ${BUSINESS.name}`,
     "",
@@ -27,6 +30,7 @@ export function GET() {
     `Service area: ${SERVICE_AREAS.join(", ")} and the surrounding Houston, San Antonio, and Austin metros (local staff in San Antonio and Austin).`,
     "",
     `Credentials: ${CREDENTIALS.sentence}`,
+    `Turnaround: ${TURNAROUND.sentence}`,
     "",
     "## Key pages",
     "",
@@ -56,6 +60,10 @@ export function GET() {
     "## Service areas",
     "",
     ...markets.map((m) => `- [Signs in ${m.cityState}](${B}/locations/${m.slug})`),
+    "",
+    "## Completed jobs (sizes and materials from the permit drawing)",
+    "",
+    ...jobs.map((p) => `- [${p.title}, ${p.location}](${B}/portfolio/${p.id}): ${getCase(p.id).summary}`),
     "",
     "## Guides & articles",
     "",
