@@ -167,7 +167,7 @@ const SERVICES = {
         },
         {
           "id": "town-square-socialhouse",
-          "fact": "Halo-lit letters beside a lit logo cabinet with a 3/16-inch acrylic face and 4-inch returns."
+          "fact": "Face-lit letters under a lit logo box with a 3/16-inch acrylic face, plus halo-lit letters along the entry canopy."
         }
       ]
     },

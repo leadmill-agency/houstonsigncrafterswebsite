@@ -182,7 +182,7 @@ export default async function JobPage({ params }) {
         <div className="mx-auto max-w-4xl px-4 py-14 sm:px-6">
           <h2 className="text-3xl font-bold text-ink">Who did the work</h2>
           <p className="mt-5 text-lg leading-relaxed text-steel">
-            We drew this sign, built it in our Houston shop, and installed it with our own crew.{" "}
+            {c.made || "We drew this sign, built it in our Houston shop, and installed it with our own crew."}{" "}
             {c.permit ? `${c.permit} ` : ""}
             You can read how a project runs from survey to install on our{" "}
             <Link href="/sign-process" className={inlineLink}>sign process page</Link>
