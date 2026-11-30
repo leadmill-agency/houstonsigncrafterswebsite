@@ -10,7 +10,7 @@ export default function PrivacyPage() {
   return (
     <main className="mx-auto max-w-3xl px-4 py-14 sm:px-6">
       <h1 className="text-3xl font-bold text-ink">Privacy Policy</h1>
-      <p className="mt-2 text-sm text-steel">Last updated: June 2026</p>
+      <p className="mt-2 text-sm text-steel">Last updated: November 2026</p>
 
       <div className="prose-content mt-8">
         <p>
@@ -42,7 +42,8 @@ export default function PrivacyPage() {
 
         <h2>Your choices</h2>
         <p>
-          You can opt out of marketing emails at any time using the unsubscribe link. To request
+          You can opt out of marketing emails at any time using the unsubscribe link. To stop
+          text messages, reply STOP to any text from us. To request
           access to or deletion of your information, contact us at{" "}
           <a href={`mailto:${BUSINESS.email}`}>{BUSINESS.email}</a>.
         </p>

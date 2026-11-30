@@ -236,6 +236,17 @@ export default function LeadForm({
         {pending ? "Sending…" : submitLabel}
       </button>
 
+      {/* Texting consent (owner request 2026-11-30): the CRM now texts a
+          reply to quote, mockup and contact requests. Guide downloads get no
+          texts, so that form doesn't carry the line. */}
+      {kind !== "guide" && (
+        <p className="mt-3 text-xs leading-snug text-steel">
+          By sending this, you agree to get texts from Houston Sign Crafters about your request.
+          Message and data rates may apply. Reply STOP to opt out.{" "}
+          <a href="/privacy" className="underline">Privacy</a>
+        </p>
+      )}
+
       {state?.ok === true && (
         <p aria-live="polite" className="mt-4 rounded border border-green-300 bg-green-50 p-3 text-sm font-medium text-green-800">
           {state.message}
