@@ -56,7 +56,7 @@ export const HOME_FAQS = [
   // ---- Timelines
   {
     q: "How long does it take to get a sign made and installed?",
-    a: "We install your sign 4 to 5 weeks after the permit is approved. Counting the permit wait, channel letter and storefront signs typically take 6 to 8 weeks from approved design to installation. Monument signs run 10 to 12 weeks because of the base construction. Permit turnaround is the biggest variable, so we give you a schedule with your estimate. If you have a hard date like a grand opening, tell us up front and we will say honestly whether we can hit it.",
+    a: "We install channel letter and storefront signs 4 to 5 weeks after the permit is approved. Counting the permit wait, they typically take 6 to 8 weeks from approved design to installation. Monument signs take longer, 10 to 12 weeks, because of the base construction. Permit turnaround is the biggest variable, so we give you a schedule with your estimate. If you have a hard date like a grand opening, tell us up front and we will say honestly whether we can hit it.",
   },
   {
     q: "Can you rush a sign for a grand opening?",

@@ -155,7 +155,7 @@ export const CREDENTIALS = {
     "Texas electrical sign contractor, TDLR license #19244",
     "Bonded and insured",
     "Family-owned in Houston",
-    "Installed 4 to 5 weeks after permit approval",
+    "Storefront signs installed 4 to 5 weeks after permit approval",
     "We own our lifts and cranes",
     "UL-certified fabrication",
     "Our own install crew",
@@ -173,11 +173,14 @@ export const CREDENTIALS = {
 // permit approved"). The clock starts when the permit is approved, not at the
 // deposit. With the permit wait in front of it, this lines up with the 6 to 8
 // weeks from approved design that data/pricing.js gives for channel letters.
+// Same day, asked whether it covers monuments: "monuments take longer". So the
+// claim is for channel letters and storefront signs only; never state it for
+// monument, pole or pylon signs.
 // The owner also calls this the fastest turnaround in Houston. That comparison
 // is NOT published: no competitor publishes a number to compare against.
 export const TURNAROUND = {
   afterPermit: "4 to 5 weeks",
-  sentence: "We install your sign 4 to 5 weeks after the permit is approved.",
+  sentence: "We install channel letter and storefront signs 4 to 5 weeks after the permit is approved. Monument signs take longer.",
 };
 
 export default BUSINESS;

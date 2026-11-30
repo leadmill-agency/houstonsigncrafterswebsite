@@ -2716,6 +2716,10 @@ const CASES = {
         "Raceways"
       ],
       [
+        "Also on this job",
+        "A tenant panel on the plaza pylon sign"
+      ],
+      [
         "Location",
         "Houston, TX"
       ]
@@ -3638,6 +3642,10 @@ const CASES = {
       [
         "Letter height, tower sign",
         "18 in for TOWN SQUARE and 15.5 in for SOCIALHOUSE"
+      ],
+      [
+        "Also on this job",
+        "A tenant panel on the plaza pylon sign"
       ],
       [
         "Location",

@@ -205,7 +205,7 @@ const AUDIENCES = {
       },
       {
         "h": "A timeline you can plan an opening around",
-        "p": "We install 4 to 5 weeks after the permit is approved. With the permit wait, a channel letter project typically takes 6 to 8 weeks, and the size of the sign does not change that. Tell us your opening date in the first call and we will work the permit and build dates back from it."
+        "p": "We install channel letters and storefront signs 4 to 5 weeks after the permit is approved. With the permit wait, a channel letter project typically takes 6 to 8 weeks, and the size of the sign does not change that. Tell us your opening date in the first call and we will work the permit and build dates back from it."
       },
       {
         "h": "Licensed, bonded and insured",
