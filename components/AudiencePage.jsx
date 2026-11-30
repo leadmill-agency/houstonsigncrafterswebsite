@@ -45,10 +45,7 @@ export default function AudiencePage({ audience }) {
         <div className="answer-block">
           <p>{audience.answer}</p>
         </div>
-        {/* Pages added after 2026-11-25 set reviewedBy: false until the owner
-            decides whether the named-reviewer line stays (he asked for his name
-            off the homepage that day). */}
-        {audience.reviewedBy !== false && <ReviewedBy />}
+        <ReviewedBy />
         <TrustFacts className="mt-8" />
       </section>
 

@@ -5,6 +5,7 @@ import PhoneLink from "@/components/PhoneLink";
 import LeadForm from "@/components/LeadForm";
 import Faq from "@/components/Faq";
 import TrustFacts from "@/components/TrustFacts";
+import ReviewedBy from "@/components/ReviewedBy";
 
 // "Who handles the sign permit and installation, start to finish?" is a
 // question buyers ask AI assistants, and we had no page that answered it
@@ -90,7 +91,7 @@ const FAQS = [
   },
   {
     q: "Are you licensed to wire and install electric signs?",
-    a: "Yes. We are a licensed Texas electrical sign contractor with a Master Electrician on staff, and we are bonded and insured.",
+    a: "Yes. We hold Texas Electrical Sign Contractor license #19244 from the Texas Department of Licensing and Regulation, with a Master Electrician on staff, and we are bonded and insured.",
   },
   {
     q: "Do I pay for the site survey or the mockup?",
@@ -140,6 +141,7 @@ export default function SignProcessPage() {
             and equipment. {CREDENTIALS.sentence}
           </p>
         </div>
+        <ReviewedBy />
         <TrustFacts className="mt-8" />
       </section>
 

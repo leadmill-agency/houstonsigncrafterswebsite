@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { BUSINESS, SERVICE_AREAS } from "@/data/business";
+import { BUSINESS, SERVICE_AREAS, CREDENTIALS } from "@/data/business";
 import { getAllServices } from "@/data/services";
 import { getAllMarkets } from "@/data/markets";
 import PhoneLink from "@/components/PhoneLink";
@@ -64,8 +64,10 @@ export default function CompanyFactsPage() {
               ["Phone", <PhoneLink key="p" className="font-semibold text-ink underline underline-offset-2" showIcon={false} />],
               ["Email", BUSINESS.email],
               ["Hours", BUSINESS.hoursLabel],
-              ["Reviews", `${BUSINESS.reviews.rating}★ across ${BUSINESS.reviews.count} reviews (${BUSINESS.reviews.source})`],
-              ["Licensing", "Licensed Texas electrical sign contractor (Texas Department of Licensing and Regulation), with a Master Electrician on staff"],
+              ["Reviews", `${BUSINESS.reviews.rating.toFixed(1)} stars from ${BUSINESS.reviews.count} ${BUSINESS.reviews.source} reviews, as of November 2026`],
+              ["Legal name", `${CREDENTIALS.license.legalEntity}, operating as Houston Sign Crafters`],
+              ["Ownership", "Family-owned and locally owned"],
+              ["Licensing", <span key="lic">Texas Electrical Sign Contractor license #{CREDENTIALS.license.number}, issued by the Texas Department of Licensing and Regulation, with a Master Electrician on staff. Check it on the <a href={CREDENTIALS.license.lookupUrl} target="_blank" rel="noopener noreferrer" className="underline decoration-fog underline-offset-2 hover:decoration-signal">state license search</a>.</span>],
               ["Bonded and insured", "Yes"],
               ["Crew and equipment", "Our own crew installs every sign. We own our lifts and cranes."],
               ["Warranty", "5-year warranty on our signs"],

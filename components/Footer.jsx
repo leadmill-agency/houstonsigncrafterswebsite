@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { BUSINESS } from "@/data/business";
+import { BUSINESS, CREDENTIALS } from "@/data/business";
 import { getAllServices } from "@/data/services";
 import { getAllMarkets } from "@/data/markets";
 
@@ -19,7 +19,7 @@ export default function Footer() {
             <Image src="/logo-dark.png" alt="Houston Sign Crafters" width={1336} height={271} className="h-9 w-auto" />
             <p className="mt-3 text-sm leading-relaxed">{BUSINESS.tagline}</p>
             <p className="mt-3 text-sm leading-relaxed text-white/60">
-              Licensed Texas electrical sign contractor (TDLR). Bonded and insured.
+              {CREDENTIALS.footer}
             </p>
             <p className="mt-4 text-sm">
               <a href={BUSINESS.phoneHref} className="font-semibold text-white hover:text-signal">

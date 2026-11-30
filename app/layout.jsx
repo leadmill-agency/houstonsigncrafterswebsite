@@ -78,6 +78,7 @@ export default function RootLayout({ children }) {
     })),
     areaServed: SERVICE_AREAS.map((name) => ({ "@type": "City", name })),
     sameAs: BUSINESS.sameAs,
+    legalName: CREDENTIALS.license.legalEntity,
     founder: { "@id": REVIEWER.id },
     // State licence, checked against TDLR's public search (data/business.js CREDENTIALS).
     hasCredential: {

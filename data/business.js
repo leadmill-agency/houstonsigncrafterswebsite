@@ -48,11 +48,13 @@ export const BUSINESS = {
 
   priceRange: "$$",
 
-  // Aggregate review rating shown in the trust bar + LocalBusiness schema.
-  // Source: aggregated across review platforms (confirmed by owner, 2026-06).
-  // `count` is a string so we can show "428+". Set rating to null to hide the
-  // star rating everywhere (the rest of the trust bar still renders).
-  reviews: { rating: 4.8, count: "428+", countNumeric: 428, source: "Google & Trustpilot" },
+  // Review rating shown in the trust bar and the LocalBusiness schema.
+  // Owner, 2026-11-30: "update our google reviews on our website to be 34".
+  // Source is the live Google listing, read that day: 5.0 from 34 reviews.
+  // The old "4.8 from 428+ (Google & Trustpilot)" figure could not be verified
+  // and three separate checks flagged it. Update these numbers when the Google
+  // count moves; never round up or add other platforms.
+  reviews: { rating: 5.0, count: "34", countNumeric: 34, source: "Google", asOf: "2026-11-30" },
 
   // Verifiable differentiators for the trust bar (no unverified claims).
   trustPoints: [
@@ -131,34 +133,39 @@ export const SERVICE_AREAS = [
 // look for; ChatGPT was repeating a competitor's version of them and had none
 // of ours to repeat.
 //   - Licence: TDLR public search shows IMEX ENTERPRISES LLC at our address,
-//     Electrical Sign Contractor, status Active, first issued 2025-03-31,
-//     expires 2027-03-31. Re-check before that date.
-//   - `number` and `legalEntity` stay null until the owner says to print them
-//     (house rule). Fill them in here and they appear wherever credentials do.
-//   - Bonded and insured, and owning our lifts and cranes: owner, in writing.
+//     Electrical Sign Contractor #19244, status Active, first issued
+//     2025-03-31, expires 2027-03-31. Re-check before that date.
+//   - Owner said on 2026-11-30 to print the licence number and the legal name.
+//   - Family-owned, bonded and insured, owns its lifts and cranes: owner, in
+//     writing, same day.
 // The company started in 2025. That is not printed as a selling point.
 export const CREDENTIALS = {
   license: {
     name: "Texas Electrical Sign Contractor",
     authority: "Texas Department of Licensing and Regulation",
     authorityShort: "TDLR",
-    number: null,
-    legalEntity: null,
+    number: "19244",
+    legalEntity: "IMEX Enterprises LLC",
+    lookupUrl: "https://www.tdlr.texas.gov/LicenseSearch/",
     verified: "2026-11-30",
     expires: "2027-03-31",
   },
   // Short labels for trust rows. Order = what a commercial buyer checks first.
   points: [
-    "Licensed Texas electrical sign contractor",
+    "Texas electrical sign contractor, TDLR license #19244",
     "Bonded and insured",
+    "Family-owned in Houston",
     "We own our lifts and cranes",
     "UL-certified fabrication",
     "Our own install crew",
     "5-year warranty",
   ],
-  // One sentence for footers and page intros.
+  // One sentence for page intros and llms.txt.
   sentence:
-    "Houston Sign Crafters is a licensed Texas electrical sign contractor (TDLR), bonded and insured, with a Master Electrician on staff. We own our lifts and cranes, and our own crew installs every sign.",
+    "Houston Sign Crafters is a family-owned Houston sign company, operated by IMEX Enterprises LLC. We hold Texas Electrical Sign Contractor license #19244 from the Texas Department of Licensing and Regulation, with a Master Electrician on staff, and we are bonded and insured. We own our lifts and cranes, and our own crew installs every sign.",
+  // Footer line, on every page.
+  footer:
+    "Texas Electrical Sign Contractor license #19244 (TDLR). Bonded and insured. Houston Sign Crafters is operated by IMEX Enterprises LLC.",
 };
 
 export default BUSINESS;

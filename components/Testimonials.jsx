@@ -32,7 +32,7 @@ export default function Testimonials({ limit = 6, heading = "What Houston busine
         <div className="flex flex-wrap items-end justify-between gap-4">
           <h2 className="text-3xl font-bold text-ink sm:text-4xl">{heading}</h2>
           <p className="text-sm text-steel">
-            {BUSINESS.reviews?.rating ? `${BUSINESS.reviews.rating.toFixed(1)} stars · ${BUSINESS.reviews.count} reviews · ` : ""}
+            {BUSINESS.reviews?.rating ? `${BUSINESS.reviews.rating.toFixed(1)} stars from ${BUSINESS.reviews.count} Google reviews · ` : ""}
             word for word from our Google listing
           </p>
         </div>

@@ -5,8 +5,8 @@ import PhoneLink from "@/components/PhoneLink";
 import TrustFacts from "@/components/TrustFacts";
 
 // Real reviews only, word for word from our Google listing (data/testimonials.js).
-// No rating or review count is printed here: the count on Google is the one
-// people can check, so this page links straight to it.
+// The rating and count come from BUSINESS.reviews (the live Google listing, read
+// 2026-11-30) and the page links straight to that listing so anyone can check.
 
 export const metadata = {
   title: "Houston Sign Crafters Reviews",
@@ -37,8 +37,9 @@ export default function ReviewsPage() {
             What Houston business owners say about us
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-white/80">
-            These reviews are quoted word for word from our Google listing. You can read every
-            review there, good or bad.
+            We hold {BUSINESS.reviews.rating.toFixed(1)} stars from {BUSINESS.reviews.count} reviews on Google, as of
+            November 2026. The reviews below are quoted word for word from that listing, and you can
+            read every one there.
           </p>
           <div className="mt-7 flex flex-col gap-3 sm:flex-row">
             {GOOGLE_LISTING && (

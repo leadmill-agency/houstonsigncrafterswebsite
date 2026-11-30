@@ -172,7 +172,6 @@ const AUDIENCES = {
   // _project/CHATGPT-RANKING-VS-4D-2026-11-30.md). Facts only.
   "retail-and-office-signs": {
     "slug": "retail-and-office-signs",
-    "reviewedBy": false,
     "name": "Retail and Office Buildings",
     "metaTitle": "Retail and Office Building Signs in Houston",
     "metaDescription": "Signs for retail stores and office buildings in Houston: storefront letters, monument and lobby signs. Licensed, bonded and insured. Free site survey.",
@@ -287,7 +286,6 @@ const AUDIENCES = {
   // _project/CHATGPT-RANKING-VS-4D-2026-11-30.md). Facts only.
   "shopping-center-signs": {
     "slug": "shopping-center-signs",
-    "reviewedBy": false,
     "name": "Shopping Centers and Multi-Tenant Properties",
     "metaTitle": "Shopping Center and Multi-Tenant Signs in Houston",
     "metaDescription": "Shopping center signs in Houston: pylon and monument signs, tenant panels, storefront letters, and repairs. Licensed, bonded and insured, with our own cranes.",

@@ -105,8 +105,16 @@ export const HOME_FAQS = [
 
   // ---- Trust
   {
+    q: "Is Houston Sign Crafters family-owned?",
+    a: "Yes. We are a family-owned, locally owned sign company based in Houston. When you call, a sign maker answers, and most days that is our owner.",
+  },
+  {
+    q: "Is Houston Sign Crafters licensed and insured?",
+    a: "Yes. We hold Texas Electrical Sign Contractor license #19244 from the Texas Department of Licensing and Regulation, with a Master Electrician on staff. We are bonded and insured. The license is held by IMEX Enterprises LLC, the company that operates Houston Sign Crafters, and you can check it on the state's license search.",
+  },
+  {
     q: "How is Houston Sign Crafters rated?",
-    a: "We hold a 4.8-star rating across more than 428 reviews. We work with storefront and restaurant owners, property managers, and general contractors across Greater Houston, and you can see completed installs for businesses like Slick City, Pizza Hut, Marshalls, Meerut BBQ, and The Peach Cobbler Factory on this site.",
+    a: "We hold a 5.0-star rating on Google from 34 reviews, as of November 2026. We work with storefront and restaurant owners, property managers, and general contractors across Greater Houston, and you can see completed installs for businesses like Slick City, Pizza Hut, Marshalls, Meerut BBQ, and The Peach Cobbler Factory on this site.",
   },
   {
     q: "Do you work with general contractors and property managers?",

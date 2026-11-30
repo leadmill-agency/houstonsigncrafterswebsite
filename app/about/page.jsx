@@ -6,15 +6,16 @@ import TrustFacts from "@/components/TrustFacts";
 export const metadata = {
   title: "About Us",
   description:
-    "Houston Sign Crafters is a locally owned Houston sign company. Licensed Texas electrical sign contractor, bonded and insured, with our own shop, crew, lifts and cranes.",
+    "Houston Sign Crafters is a family-owned Houston sign company. Texas electrical sign contractor license #19244, bonded and insured, with our own shop, crew, lifts and cranes.",
   alternates: { canonical: "/about" },
 };
 
 // Facts on this page are owner-confirmed (CREDENTIALS in data/business.js) or
 // already published elsewhere on the site. The owner is not named here.
 const FACTS = [
-  ["What we are", "A locally owned sign company in Houston, Texas. We design, build, permit, and install commercial signs."],
-  ["Licensed", "Texas electrical sign contractor, licensed by the Texas Department of Licensing and Regulation (TDLR), with a Master Electrician on staff."],
+  ["What we are", "A family-owned, locally owned sign company in Houston, Texas. We design, build, permit, and install commercial signs."],
+  ["Legal name", "IMEX Enterprises LLC, operating as Houston Sign Crafters."],
+  ["Licensed", "Texas Electrical Sign Contractor license #19244, issued by the Texas Department of Licensing and Regulation (TDLR), with a Master Electrician on staff. Anyone can check it on the state's license search."],
   ["Bonded and insured", "Yes. Ask us for proof of insurance before work starts."],
   ["Our shop", "1359 E 40th St, Houston, TX 77022. Signs are cut, bent, wired, and painted here."],
   ["Our crew and equipment", "Our own crew installs every sign. We own our lifts and cranes."],
@@ -29,7 +30,7 @@ export default function AboutPage() {
       <section className="bg-ink text-white">
         <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:py-16">
           <h1 className="max-w-3xl text-3xl font-bold leading-tight sm:text-4xl lg:text-5xl">
-            A locally owned Houston sign company
+            A family-owned Houston sign company
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-white/80">
             We design, build, permit, and install commercial signs with our own people, in our own
