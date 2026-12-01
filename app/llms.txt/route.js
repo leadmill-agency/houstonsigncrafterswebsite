@@ -44,6 +44,7 @@ export function GET() {
     `- [For property managers](${B}/property-managers)`,
     `- [Franchise & multi-location signage](${B}/franchise-signage)`,
     `- [Sign permits by jurisdiction](${B}/sign-permits)`,
+    `- [Sign permit finder](${B}/tools/sign-permit-finder): pick a Houston-area city to see which office issues the sign permit and its stated review time`,
     `- [How a sign project works: survey, permit, build, install](${B}/sign-process)`,
     `- [Retail and office building signs](${B}/retail-and-office-signs)`,
     `- [Shopping center and multi-tenant signs](${B}/shopping-center-signs)`,

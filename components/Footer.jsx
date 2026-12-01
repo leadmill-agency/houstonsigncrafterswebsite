@@ -71,6 +71,7 @@ export default function Footer() {
               <li><Link href="/book" className="hover:text-white">Book My Call</Link></li>
               <li><Link href="/pricing" className="hover:text-white">Sign Pricing</Link></li>
               <li><Link href="/sign-permits" className="hover:text-white">Sign Permits by City</Link></li>
+              <li><Link href="/tools/sign-permit-finder" className="hover:text-white">Sign permit finder</Link></li>
               <li><Link href="/free-mockup" className="hover:text-white">Free Design Mockup</Link></li>
               <li><Link href="/sign-mockup" className="hover:text-white">Sign Mockup Tool</Link></li>
               <li><Link href="/community-boards" className="hover:text-white">Community Boards</Link></li>
