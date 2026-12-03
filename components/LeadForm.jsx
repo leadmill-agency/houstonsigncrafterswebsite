@@ -36,7 +36,13 @@ export default function LeadForm({
   // laptop screen beside the headline (owner request 2026-11-25). Same fields,
   // less air: a shorter message box and the photo control on one line.
   compact = false,
+  // layout="hero" (homepage, owner 2026-12-02): the form sits under the headline
+  // beside the hero photo. He asked for exactly five things: name, email, phone,
+  // a photo and a short description. So no Project Name here, the three contact
+  // fields share one row, and the photo button sits beside the description.
+  layout = "default",
 }) {
+  const hero = layout === "hero";
   const [state, formAction, pending] = useActionState(submitLead, initialState);
   const formRef = useRef(null);
   const router = useRouter();
@@ -147,12 +153,12 @@ export default function LeadForm({
       ref={formRef}
       action={formAction}
       onSubmit={guardPhotoSize}
-      className={`rounded-sm bg-white shadow-[0_1px_3px_rgb(13_23_34/0.08),0_14px_32px_-18px_rgb(13_23_34/0.28)] ${compact ? "p-5 md:p-6" : "p-6 md:p-8"} text-left ${className}`}
+      className={`rounded-sm bg-white shadow-[0_1px_3px_rgb(13_23_34/0.08),0_14px_32px_-18px_rgb(13_23_34/0.28)] ${hero ? "p-4 md:p-5" : compact ? "p-5 md:p-6" : "p-6 md:p-8"} text-left ${className}`}
     >
       {heading && (
-        <div className={compact ? "mb-4" : "mb-5"}>
+        <div className={hero ? "mb-3" : compact ? "mb-4" : "mb-5"}>
           <p className="font-display text-lg font-bold leading-tight text-ink sm:text-xl">{heading}</p>
-          {subheading && <p className={`text-sm text-steel ${compact ? "mt-1.5 leading-snug" : "mt-2 leading-relaxed"}`}>{subheading}</p>}
+          {subheading && <p className={`text-sm text-steel ${hero ? "mt-1 leading-snug" : compact ? "mt-1.5 leading-snug" : "mt-2 leading-relaxed"}`}>{subheading}</p>}
         </div>
       )}
       <input type="hidden" name="kind" value={kind} />
@@ -164,27 +170,29 @@ export default function LeadForm({
         <label>Leave blank<input type="text" name="website" tabIndex={-1} autoComplete="off" /></label>
       </div>
 
-      <div className={`grid sm:grid-cols-2 ${compact ? "gap-3" : "gap-4"}`}>
+      <div className={hero ? "grid gap-2.5 sm:grid-cols-3" : `grid sm:grid-cols-2 ${compact ? "gap-3" : "gap-4"}`}>
         <Field label="Name" name="name" required autoComplete="name" state={state} />
         <Field label="Email" name="email" type="email" required autoComplete="email" state={state} />
         <Field label="Phone" name="phone" type="tel" required={phoneRequired} autoComplete="tel" state={state} />
         {/* Owner request 2026-08-31: free-text Project Name. Posts as `company`
             so it rides the existing pipeline (CRM company field + Slack card). */}
-        <Field label="Project Name" name="company" autoComplete="organization" placeholder="Business or project name" state={state} />
+        {!hero && <Field label="Project Name" name="company" autoComplete="organization" placeholder="Business or project name" state={state} />}
       </div>
 
-      <div className={compact ? "mt-3" : "mt-4"}>
+      <div className={hero ? "mt-2.5 grid gap-2.5 sm:grid-cols-[1fr_auto]" : undefined}>
+      <div className={hero ? undefined : compact ? "mt-3" : "mt-4"}>
         <label className="mb-1.5 block text-xs font-semibold text-carbon">{messageLabel}</label>
         <textarea
           name="message"
           rows={compact ? 2 : 4}
           placeholder="What kind of sign, rough size, and where it's going. Anything helps."
-          className="field w-full resize-y rounded-sm border border-fog px-3 py-2 text-sm text-carbon"
+          className="field w-full resize-y rounded-sm border border-fog px-3 py-2 text-base text-carbon sm:text-sm"
         />
       </div>
 
       {showPhotos && (
-        <div className={compact ? "mt-3" : "mt-4"}>
+        <div className={hero ? "sm:max-w-[11rem]" : compact ? "mt-3" : "mt-4"}>
+          {hero && <span className="mb-1.5 block text-xs font-semibold text-carbon">Photo <span className="font-normal text-steel">(optional)</span></span>}
           {!compact && (
             <span className="mb-1.5 block text-xs font-semibold text-carbon">
               Photo of your building or current sign <span className="font-normal text-steel">(optional)</span>
@@ -208,7 +216,7 @@ export default function LeadForm({
                 className="sr-only"
               />
             </label>
-            {compact && photos.length === 0 && !photoBusy && (
+            {compact && !hero && photos.length === 0 && !photoBusy && (
               <span className="text-xs text-steel">Optional. Your building or current sign.</span>
             )}
             {photoBusy && <span className="text-xs text-steel" aria-live="polite">Preparing photo…</span>}
@@ -231,6 +239,7 @@ export default function LeadForm({
           {photoNote && <p className="mt-2 text-xs text-steel" aria-live="polite">{photoNote}</p>}
         </div>
       )}
+      </div>
 
       <button type="submit" disabled={pending || photoBusy} className={`btn btn-primary btn-lg w-full justify-center disabled:cursor-not-allowed disabled:opacity-60 ${compact ? "mt-4" : "mt-5"}`}>
         {pending ? "Sending…" : submitLabel}
@@ -240,7 +249,7 @@ export default function LeadForm({
           reply to quote, mockup and contact requests. Guide downloads get no
           texts, so that form doesn't carry the line. */}
       {kind !== "guide" && (
-        <p className="mt-3 text-xs leading-snug text-steel">
+        <p className={`text-xs leading-snug text-steel ${hero ? "mt-2" : "mt-3"}`}>
           By sending this, you agree to get texts from Houston Sign Crafters about your request.
           Message and data rates may apply. Reply STOP to opt out.{" "}
           <a href="/privacy" className="underline">Privacy</a>
@@ -275,7 +284,7 @@ function Field({ label, name, type = "text", required = false, autoComplete = "o
         required={required}
         autoComplete={autoComplete}
         placeholder={placeholder}
-        className="field w-full rounded-sm border border-fog px-3 py-2 text-sm text-carbon"
+        className="field w-full rounded-sm border border-fog px-3 py-2 text-base text-carbon sm:text-sm"
       />
       {error && <p className="mt-1 text-xs text-red-600">{error}</p>}
     </div>

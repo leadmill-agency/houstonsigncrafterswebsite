@@ -73,6 +73,12 @@ export default function Nav() {
               <PhoneLink className="btn btn-slim btn-primary whitespace-nowrap" label="Call Us Now" />
             </div>
 
+            {/* Phones: the call button lives in the pinned header, so a call is one
+                tap away on every page and screen (owner: buyers call). */}
+            {/* The wrapper does the hiding: .btn sets its own display, which beats md:hidden. */}
+            <div className="ml-auto md:hidden">
+              <PhoneLink className="btn btn-primary btn-sm whitespace-nowrap" label="Call" />
+            </div>
             <button
               className="md:hidden relative inline-flex h-11 w-11 items-center justify-center text-ink transition-transform active:scale-[0.96]"
               onClick={() => setOpen((v) => !v)}

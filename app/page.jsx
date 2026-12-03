@@ -16,11 +16,11 @@ import Testimonials from "@/components/Testimonials";
 import PORTFOLIO from "@/data/portfolio";
 import TrustFacts from "@/components/TrustFacts";
 
-// Hero + closing band use real HSC installs, not stock (design critique
-// 2026-10-08: the stock welding shot was darkened into a navy wash and the
-// first screen had no visible photograph). The dark block wall on the S.S.
-// Perfumes shot carries white type on its own, so the overlay stays light.
-const HERO_IMG = "/portfolio/ssperfumes.jpg";
+// Hero + closing band use real HSC installs, not stock. The hero is the Slick
+// City install photo the owner picked on 2026-12-02 (raw phone photo from the
+// job, Signs/.../Raw Installs/Client Sorted/Slick City). Swap it for a photo of
+// an installer in the bucket at the letters when he has one.
+const HERO_IMG = "/portfolio/extra/slick-city-install-dusk.jpg";
 const CLOSING_IMG = "/portfolio/emporium.jpg";
 
 const WHAT_YOU_GET = [
@@ -49,55 +49,53 @@ export default function HomePage() {
   return (
     <main>
       {/* Hero */}
+      {/* Hero (owner 2026-12-02): he called the old background photo "terrible" and
+          asked for the look of cabanapools.com: one photo of real work on the right,
+          the headline on the left, the form under it. He picked the Slick City
+          install shot (our lift and truck under the sign) and asked that the form
+          keep name, email, phone, a photo and a short description. On phones the
+          photo is a block above the copy. The whole form still fits one laptop
+          screen: re-measure at 1366x650 and 1440x765 after any change here. */}
       <section className="relative isolate overflow-hidden bg-ink text-white">
-        <Image
-          src={HERO_IMG}
-          alt="Illuminated channel letters we built and installed for S.S. Perfumes in Houston, lit at dusk"
-          fill
-          priority
-          sizes="100vw"
-          className="absolute inset-0 -z-10 object-cover object-[62%_100%]"
-        />
-        {/* Neutral black, not brand navy, so the photo keeps its own colour.
-            Bottom-anchored crop keeps the lit storefront and leaves the sign's
-            lettering out of the frame, so nothing competes with the headline. */}
-        <div className="absolute inset-0 -z-10 hidden bg-gradient-to-r from-black/85 via-black/60 via-45% to-black/15 lg:block" />
-        {/* Phones and tablets: the text runs the full width and the hero is tall,
-            so the photo is zoomed in and its lettering lands under the copy. An
-            even dark wash keeps every line readable (phone audit 2026-12-02). */}
-        <div className="absolute inset-0 -z-10 bg-black/80 lg:hidden" />
+        <div className="relative h-48 sm:h-72 lg:absolute lg:inset-y-0 lg:right-0 lg:-z-10 lg:h-auto lg:w-[58%]">
+          <Image
+            src={HERO_IMG}
+            alt="The Slick City Action Park sign in Webster on install day, with our lift and truck under it"
+            fill
+            priority
+            sizes="(max-width: 1024px) 100vw, 58vw"
+            className="object-cover object-[50%_30%]"
+          />
+          <div className="absolute inset-0 hidden bg-gradient-to-r from-ink via-ink/35 via-30% to-ink/0 lg:block" />
+          <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-b from-ink/0 to-ink lg:hidden" />
+        </div>
 
-        <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:px-6 lg:min-h-[min(calc(100svh-8.5rem),47.5rem)] lg:grid-cols-2 lg:items-center lg:py-8">
-          <div className="stagger-in flex flex-col justify-center">
+        <div className="mx-auto max-w-6xl px-4 pb-10 pt-2 sm:px-6 lg:flex lg:min-h-[min(calc(100svh-8.5rem),47.5rem)] lg:items-center lg:py-3">
+          <div className="stagger-in w-full lg:max-w-[37rem]">
             {/* The claim leads; the SEO phrase lives in the first body sentence. */}
-            <h1 className="text-5xl font-bold leading-[0.98] sm:text-6xl lg:text-7xl">Signs built in our own shop</h1>
-            <p className="mt-5 max-w-lg text-lg text-white/80">
-              A Houston sign company that does the whole job on custom business signs:{" "}
+            <h1 className="text-5xl font-bold leading-[0.98] sm:text-6xl lg:text-5xl">Signs built in our own shop</h1>
+            <p className="mt-3 text-lg text-white/80 lg:mt-2 lg:text-base">
+              A Houston sign company that does the whole job:{" "}
               <Link href="/services/channel-letters" className="hover:underline hover:underline-offset-2">channel letters in Houston</Link>,{" "}
-              <Link href="/services/monument-signs" className="hover:underline hover:underline-offset-2">monument signs</Link>, and{" "}
-              <Link href="/services/pole-signs" className="hover:underline hover:underline-offset-2">pole signs</Link>, built and installed by our own crew. 5-year warranty on every one.
+              <Link href="/services/monument-signs" className="hover:underline hover:underline-offset-2">monument signs</Link> and{" "}
+              <Link href="/services/pole-signs" className="hover:underline hover:underline-offset-2">pole signs</Link>, built and installed by our own crew.
             </p>
-            {/* Call is THE action (owner 2026-10-07: buyers call, so make it loud;
-                text option removed, nobody used it). The quote form sits beside the hero. */}
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <PhoneLink className="btn btn-primary btn-lg" label={`Call ${BUSINESS.phone}`} />
-            </div>
-            <OfferBadge tone="dark" className="mt-5" />
-            {/* Three items that fit one line; the full list lives on /about. */}
-            <TrustBar tone="dark" className="mt-6" points={["5-year warranty", "Built in Houston"]} />
-          </div>
-
-          <div className="flex items-center">
-            <div className="w-full">
+            <div className="mt-5 lg:mt-3">
               <LeadForm
                 kind="quote"
                 submitLabel="Get My Free Quote"
-                showSignType
-                showMessage={false}
                 heading="Free design mockup in 1 business day"
-                subheading="After a free site survey, you get mockups with your sign's dimensions and a quote within one business day."
+                subheading="After a free site survey, with an itemized quote."
+                messageLabel="Short description of your project"
                 compact
+                layout="hero"
               />
+            </div>
+            {/* Reviews and two facts. Hidden on short laptop screens so the form's
+                button never drops below the fold; the header keeps Call Us Now. */}
+            <div className="mt-5 lg:mt-4 lg:[@media(max-height:719px)]:hidden">
+              <TrustBar tone="dark" points={["5-year warranty", "Built in Houston"]} />
+              <OfferBadge tone="dark" className="mt-4" />
             </div>
           </div>
         </div>
