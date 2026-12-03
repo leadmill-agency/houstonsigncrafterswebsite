@@ -58,22 +58,22 @@ export default function HomePage() {
           screen: re-measure at 1366x650 and 1440x765 after any change here. */}
       <section className="relative isolate overflow-hidden bg-ink text-white">
         {/* Phones and tablets (owner 2026-12-02: "mobile form fill out is still a
-            scroll?"): headline first, then the form, so the form and its button are
-            on the first screen. The photo and the sentence with the service links
-            come after the form. From lg up the photo fills the right 58% and the
-            order is headline, sentence, form. The photo's wrappers must stay
+            scroll?", then "add the subtext below the headline and above the form"):
+            headline, the sentence, then the form, with the form's button still on
+            the first phone screen. The photo comes after the form. From lg up the
+            photo fills the right 58%. The photo's wrappers must stay
             unpositioned so it can pin to the section on desktop. */}
-        <div className="mx-auto max-w-6xl px-4 pb-10 pt-4 sm:px-6 lg:flex lg:min-h-[min(calc(100svh-8.5rem),47.5rem)] lg:items-center lg:py-3">
+        <div className="mx-auto max-w-6xl px-4 pb-10 pt-5 sm:px-6 lg:flex lg:min-h-[min(calc(100svh-8.5rem),47.5rem)] lg:items-center lg:py-3">
           <div className="flex w-full flex-col lg:max-w-[37rem]">
             {/* The claim leads; the SEO phrase lives in the first body sentence. */}
-            <h1 className="text-[1.75rem] font-bold leading-[1.05] min-[430px]:text-4xl sm:text-6xl lg:text-5xl">Signs built in our own shop</h1>
-            <p className="order-4 mt-5 text-lg text-white/80 lg:order-2 lg:mt-2 lg:text-base">
+            <h1 className="text-3xl font-bold leading-[1.05] min-[430px]:text-4xl sm:text-6xl lg:text-5xl">Signs built in our own shop</h1>
+            <p className="mt-2 text-[0.9375rem] leading-snug text-white/80 sm:mt-3 sm:text-lg sm:leading-normal lg:mt-2 lg:text-base">
               A Houston sign company that does the whole job:{" "}
               <Link href="/services/channel-letters" className="hover:underline hover:underline-offset-2">channel letters in Houston</Link>,{" "}
               <Link href="/services/monument-signs" className="hover:underline hover:underline-offset-2">monument signs</Link> and{" "}
               <Link href="/services/pole-signs" className="hover:underline hover:underline-offset-2">pole signs</Link>, built and installed by our own crew.
             </p>
-            <div className="order-2 mt-3 lg:order-3">
+            <div className="mt-4 lg:mt-3">
               <LeadForm
                 kind="quote"
                 submitLabel="Get My Free Quote"
@@ -84,7 +84,7 @@ export default function HomePage() {
                 layout="hero"
               />
             </div>
-            <div className="relative order-3 mt-5 h-56 overflow-hidden rounded-sm sm:h-80 lg:absolute lg:inset-y-0 lg:right-0 lg:-z-10 lg:mt-0 lg:h-auto lg:w-[58%] lg:rounded-none">
+            <div className="relative mt-5 h-56 overflow-hidden rounded-sm sm:h-80 lg:absolute lg:inset-y-0 lg:right-0 lg:-z-10 lg:mt-0 lg:h-auto lg:w-[58%] lg:rounded-none">
               <Image
                 src={HERO_IMG}
                 alt="The Slick City Action Park sign in Webster on install day, with our lift and truck under it"
@@ -97,7 +97,7 @@ export default function HomePage() {
             </div>
             {/* Reviews and two facts. Hidden on short laptop screens so the form's
                 button never drops below the fold; the header keeps Call Us Now. */}
-            <div className="order-5 mt-5 lg:mt-4 lg:[@media(max-height:719px)]:hidden">
+            <div className="mt-5 lg:mt-4 lg:[@media(max-height:719px)]:hidden">
               <TrustBar tone="dark" points={["5-year warranty", "Built in Houston"]} />
               <OfferBadge tone="dark" className="mt-4" />
             </div>

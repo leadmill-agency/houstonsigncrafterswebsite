@@ -220,7 +220,7 @@ export default function LeadForm({
               <span className="text-xs text-steel">Optional. Your building or current sign.</span>
             )}
             {hero && photos.length === 0 && !photoBusy && (
-              <span className="text-xs text-steel sm:hidden">Optional. Your building or current sign.</span>
+              <span className="text-xs text-steel sm:hidden">Optional</span>
             )}
             {photoBusy && <span className="text-xs text-steel" aria-live="polite">Preparing photo…</span>}
             {photos.map((p, i) => (
