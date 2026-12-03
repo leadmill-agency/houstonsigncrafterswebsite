@@ -25,11 +25,16 @@ export default function Nav() {
   if (pathname?.startsWith("/lp") || pathname?.startsWith("/proposals")) return null;
 
   return (
-    <header className="sticky top-0 z-50">
+    // On phones the header sticks 32px above the top edge, so the email strip
+    // (exactly h-8 there) scrolls away and only the logo bar stays pinned. The
+    // strip is still the first thing on every page. From md up both stay pinned.
+    // Phone audit 2026-12-02: the two pinned bars plus the call bar were covering
+    // 29% of the screen.
+    <header className="sticky -top-8 z-50 md:top-0">
       {/* Contact topbar — email only. Removed 2026-10-15 in the critic pass, restored
           2026-10-16 per Rameel: "that actually was high converting for us". Keep it. */}
       <div className="bg-ink text-white">
-        <div className="mx-auto flex max-w-6xl items-center justify-center gap-2 px-4 py-1.5 text-[13px] sm:gap-3 sm:px-6">
+        <div className="mx-auto flex h-8 max-w-6xl items-center justify-center gap-2 px-4 text-[13px] sm:gap-3 sm:px-6 md:h-auto md:py-1.5">
           <span className="text-white/60">Email:</span>
           <a
             href={`mailto:${BUSINESS.email}`}
@@ -41,7 +46,7 @@ export default function Nav() {
       </div>
       <div className="border-b border-fog bg-white/95 backdrop-blur">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
-          <div className="flex h-20 items-center justify-between gap-4 lg:h-24">
+          <div className="flex h-16 items-center justify-between gap-4 md:h-20 lg:h-24">
             <Link href="/" className="flex items-center" aria-label="Houston Sign Crafters home">
               <Image
                 src="/logo-light.png"
@@ -49,7 +54,7 @@ export default function Nav() {
                 width={1336}
                 height={271}
                 priority
-                className="h-11 w-auto sm:h-12 lg:h-14"
+                className="h-9 w-auto md:h-12 lg:h-14"
               />
             </Link>
 

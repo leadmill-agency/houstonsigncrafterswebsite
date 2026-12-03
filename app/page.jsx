@@ -61,7 +61,11 @@ export default function HomePage() {
         {/* Neutral black, not brand navy, so the photo keeps its own colour.
             Bottom-anchored crop keeps the lit storefront and leaves the sign's
             lettering out of the frame, so nothing competes with the headline. */}
-        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-black/85 via-black/60 via-45% to-black/15" />
+        <div className="absolute inset-0 -z-10 hidden bg-gradient-to-r from-black/85 via-black/60 via-45% to-black/15 lg:block" />
+        {/* Phones and tablets: the text runs the full width and the hero is tall,
+            so the photo is zoomed in and its lettering lands under the copy. An
+            even dark wash keeps every line readable (phone audit 2026-12-02). */}
+        <div className="absolute inset-0 -z-10 bg-black/80 lg:hidden" />
 
         <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:px-6 lg:min-h-[min(calc(100svh-8.5rem),47.5rem)] lg:grid-cols-2 lg:items-center lg:py-8">
           <div className="stagger-in flex flex-col justify-center">
@@ -136,7 +140,7 @@ export default function HomePage() {
       {/* Who you'll talk to + why in-house matters. One section instead of two
           that made the same claim (design critique 2026-10-08). Copy verbatim. */}
       <section className="bg-white">
-        <div className="mx-auto grid max-w-6xl items-start gap-10 px-4 py-20 sm:px-6 lg:grid-cols-[0.95fr_1.05fr] lg:gap-16">
+        <div className="mx-auto grid max-w-6xl items-start gap-10 px-4 py-14 sm:px-6 lg:grid-cols-[0.95fr_1.05fr] lg:gap-16 lg:py-20">
           <div className="relative aspect-[4/5] overflow-hidden rounded-sm bg-cloud lg:sticky lg:top-32">
             <Image src={team.photo} alt="Illuminated channel letters we built and installed for JYS in Houston" fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />
           </div>
@@ -166,7 +170,7 @@ export default function HomePage() {
 
       {/* What you get — photo-led, not a text grid: real installed work on the
           left, a tight numbered rail on the right. */}
-      <section className="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:py-28">
+      <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:py-28">
         <div className="grid items-center gap-10 lg:grid-cols-[1.05fr_1fr] lg:gap-16">
           <div className="relative">
             <div className="img-outline relative aspect-[4/5] overflow-hidden rounded-sm">
@@ -214,7 +218,7 @@ export default function HomePage() {
       {/* What a sign costs: copy beside a real monument install, so the money
           section has a photo and not just two columns of text. */}
       <section className="bg-ink text-white">
-        <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-20 sm:px-6 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16 lg:py-24">
+        <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-14 sm:px-6 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16 lg:py-24">
           <div>
             <h2 className="text-4xl font-bold sm:text-6xl">What does a custom sign cost?</h2>
             {/* Published ranges as display numerals (critique 2026-10-08, owner
@@ -279,7 +283,7 @@ export default function HomePage() {
       {/* Process: a vertical timeline beside a night install, instead of four
           equal numbered columns. The 6-week figure is owner-verified (brand kit). */}
       <section className="bg-cloud">
-        <div className="mx-auto grid max-w-6xl gap-10 px-4 py-20 sm:px-6 lg:grid-cols-[1fr_0.8fr] lg:gap-16">
+        <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 lg:grid-cols-[1fr_0.8fr] lg:gap-16 lg:py-20">
           <div>
             <h2 className="text-4xl font-bold text-ink sm:text-5xl">How a sign gets made</h2>
             <p className="mt-2 max-w-xl text-steel">

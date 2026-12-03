@@ -34,7 +34,7 @@ export default function Footer() {
 
           <div>
             <div className="text-xs font-semibold text-white/60">Signs we make</div>
-            <ul className="mt-4 space-y-2 text-sm">
+            <ul className="mt-4 space-y-1 text-sm sm:space-y-2 [&_a]:inline-block [&_a]:py-1.5 sm:[&_a]:py-0">
               {services.map((s) => (
                 <li key={s.slug}>
                   <Link href={`/services/${s.slug}`} className="hover:text-white">{s.shortName}</Link>
@@ -45,7 +45,7 @@ export default function Footer() {
 
           <div>
             <div className="text-xs font-semibold text-white/60">Service areas</div>
-            <ul className="mt-4 space-y-2 text-sm">
+            <ul className="mt-4 space-y-1 text-sm sm:space-y-2 [&_a]:inline-block [&_a]:py-1.5 sm:[&_a]:py-0">
               <li><Link href="/locations" className="hover:text-white">Houston</Link></li>
               {markets.map((m) => (
                 <li key={m.slug}>
@@ -57,7 +57,7 @@ export default function Footer() {
 
           <div>
             <div className="text-xs font-semibold text-white/60">Company</div>
-            <ul className="mt-4 space-y-2 text-sm">
+            <ul className="mt-4 space-y-1 text-sm sm:space-y-2 [&_a]:inline-block [&_a]:py-1.5 sm:[&_a]:py-0">
               <li><Link href="/about" className="hover:text-white">About Us</Link></li>
               <li><Link href="/sign-process" className="hover:text-white">How a Sign Project Works</Link></li>
               <li><Link href="/reviews" className="hover:text-white">Reviews</Link></li>

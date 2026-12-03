@@ -36,9 +36,9 @@ export default function MobileCallBar() {
   if (hidden) return null;
   return (
     <>
-      <div aria-hidden="true" className="h-[4.25rem] lg:hidden" />
+      <div aria-hidden="true" className="h-16 lg:hidden" />
       <div
-        className={`fixed inset-x-0 bottom-0 z-40 border-t border-fog bg-white/95 p-3 backdrop-blur transition-transform duration-300 ease-out lg:hidden ${
+        className={`fixed inset-x-0 bottom-0 z-40 border-t border-fog bg-white/95 px-3 py-2 backdrop-blur transition-transform duration-300 ease-out lg:hidden ${
           pastHero ? "translate-y-0" : "translate-y-full"
         }`}
         aria-hidden={!pastHero}

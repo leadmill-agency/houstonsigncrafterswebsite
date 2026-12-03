@@ -41,7 +41,8 @@ export default function PortfolioPage() {
   const projects = getPortfolio();
   const services = getAllServices();
   const featured = projects.filter((p) => p.featured).slice(0, 4);
-  const collage = (featured.length >= 3 ? featured : projects).slice(0, 4);
+  // Three photos: one tall and two stacked. A fourth left a hole beside it.
+  const collage = (featured.length >= 3 ? featured : projects).slice(0, 3);
   const cityLinks = getAllMarkets().filter((m) => projects.some((p) => p.location === m.cityState));
 
   // ImageGallery schema referencing the real project photos.
@@ -96,7 +97,7 @@ export default function PortfolioPage() {
           {/* Collage */}
           <div className="grid grid-cols-2 gap-3">
             {collage.map((p, i) => (
-              <div key={p.id} className={`relative overflow-hidden rounded-sm ${i === 0 ? "row-span-2 aspect-[3/4]" : "aspect-[4/3]"}`}>
+              <div key={p.id} className={`relative overflow-hidden rounded-sm ${i === 0 ? "row-span-2" : "aspect-[4/3]"}`}>
                 <Image src={p.imageSrc} alt={`${p.signType} for ${p.title}`} fill sizes="(max-width: 1024px) 50vw, 25vw" className="object-cover" priority={i === 0} />
               </div>
             ))}
