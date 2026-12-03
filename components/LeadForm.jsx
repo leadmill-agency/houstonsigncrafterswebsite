@@ -153,10 +153,10 @@ export default function LeadForm({
       ref={formRef}
       action={formAction}
       onSubmit={guardPhotoSize}
-      className={`rounded-sm bg-white shadow-[0_1px_3px_rgb(13_23_34/0.08),0_14px_32px_-18px_rgb(13_23_34/0.28)] ${hero ? "p-4 md:p-5" : compact ? "p-5 md:p-6" : "p-6 md:p-8"} text-left ${className}`}
+      className={`rounded-sm bg-white shadow-[0_1px_3px_rgb(13_23_34/0.08),0_14px_32px_-18px_rgb(13_23_34/0.28)] ${hero ? "p-3 sm:p-4 md:p-5" : compact ? "p-5 md:p-6" : "p-6 md:p-8"} text-left ${className}`}
     >
       {heading && (
-        <div className={hero ? "mb-3" : compact ? "mb-4" : "mb-5"}>
+        <div className={hero ? "mb-2 sm:mb-3" : compact ? "mb-4" : "mb-5"}>
           <p className="font-display text-lg font-bold leading-tight text-ink sm:text-xl">{heading}</p>
           {subheading && <p className={`text-sm text-steel ${hero ? "mt-1 leading-snug" : compact ? "mt-1.5 leading-snug" : "mt-2 leading-relaxed"}`}>{subheading}</p>}
         </div>
@@ -170,29 +170,29 @@ export default function LeadForm({
         <label>Leave blank<input type="text" name="website" tabIndex={-1} autoComplete="off" /></label>
       </div>
 
-      <div className={hero ? "grid gap-2.5 sm:grid-cols-3" : `grid sm:grid-cols-2 ${compact ? "gap-3" : "gap-4"}`}>
+      <div className={hero ? "grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-2.5" : `grid sm:grid-cols-2 ${compact ? "gap-3" : "gap-4"}`}>
         <Field label="Name" name="name" required autoComplete="name" state={state} />
-        <Field label="Email" name="email" type="email" required autoComplete="email" state={state} />
+        <Field label="Email" name="email" type="email" required autoComplete="email" state={state} className={hero ? "order-3 col-span-2 sm:order-none sm:col-span-1" : ""} />
         <Field label="Phone" name="phone" type="tel" required={phoneRequired} autoComplete="tel" state={state} />
         {/* Owner request 2026-08-31: free-text Project Name. Posts as `company`
             so it rides the existing pipeline (CRM company field + Slack card). */}
         {!hero && <Field label="Project Name" name="company" autoComplete="organization" placeholder="Business or project name" state={state} />}
       </div>
 
-      <div className={hero ? "mt-2.5 grid gap-2.5 sm:grid-cols-[1fr_auto]" : undefined}>
+      <div className={hero ? "mt-2 grid gap-2 sm:mt-2.5 sm:grid-cols-[1fr_auto] sm:gap-2.5" : undefined}>
       <div className={hero ? undefined : compact ? "mt-3" : "mt-4"}>
         <label className="mb-1.5 block text-xs font-semibold text-carbon">{messageLabel}</label>
         <textarea
           name="message"
           rows={compact ? 2 : 4}
-          placeholder="What kind of sign, rough size, and where it's going. Anything helps."
-          className="field w-full resize-y rounded-sm border border-fog px-3 py-2 text-base text-carbon sm:text-sm"
+          placeholder={hero ? "Sign type, rough size, where it goes." : "What kind of sign, rough size, and where it's going. Anything helps."}
+          className={`field w-full resize-y rounded-sm border border-fog px-3 py-2 text-base text-carbon sm:text-sm ${hero ? "h-[3.25rem] sm:h-auto" : ""}`}
         />
       </div>
 
       {showPhotos && (
         <div className={hero ? "sm:max-w-[11rem]" : compact ? "mt-3" : "mt-4"}>
-          {hero && <span className="mb-1.5 block text-xs font-semibold text-carbon">Photo <span className="font-normal text-steel">(optional)</span></span>}
+          {hero && <span className="mb-1.5 hidden text-xs font-semibold text-carbon sm:block">Photo <span className="font-normal text-steel">(optional)</span></span>}
           {!compact && (
             <span className="mb-1.5 block text-xs font-semibold text-carbon">
               Photo of your building or current sign <span className="font-normal text-steel">(optional)</span>
@@ -219,6 +219,9 @@ export default function LeadForm({
             {compact && !hero && photos.length === 0 && !photoBusy && (
               <span className="text-xs text-steel">Optional. Your building or current sign.</span>
             )}
+            {hero && photos.length === 0 && !photoBusy && (
+              <span className="text-xs text-steel sm:hidden">Optional. Your building or current sign.</span>
+            )}
             {photoBusy && <span className="text-xs text-steel" aria-live="polite">Preparing photo…</span>}
             {photos.map((p, i) => (
               <span key={p.url} className="relative inline-block">
@@ -241,7 +244,7 @@ export default function LeadForm({
       )}
       </div>
 
-      <button type="submit" disabled={pending || photoBusy} className={`btn btn-primary btn-lg w-full justify-center disabled:cursor-not-allowed disabled:opacity-60 ${compact ? "mt-4" : "mt-5"}`}>
+      <button type="submit" disabled={pending || photoBusy} className={`btn btn-primary btn-lg w-full justify-center disabled:cursor-not-allowed disabled:opacity-60 ${hero ? "mt-3 sm:mt-4" : compact ? "mt-4" : "mt-5"}`}>
         {pending ? "Sending…" : submitLabel}
       </button>
 
@@ -270,10 +273,10 @@ export default function LeadForm({
   );
 }
 
-function Field({ label, name, type = "text", required = false, autoComplete = "off", placeholder, state }) {
+function Field({ label, name, type = "text", required = false, autoComplete = "off", placeholder, state, className = "" }) {
   const error = state?.errors?.[name];
   return (
-    <div>
+    <div className={className || undefined}>
       <label className="mb-1.5 block text-xs font-semibold text-carbon">
         {label}
         {required && <span className="ml-0.5 text-signal-600" aria-hidden="true">*</span>}
