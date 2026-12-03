@@ -131,7 +131,12 @@ export default function HomePage() {
               <span className="transition-transform duration-200 ease-[cubic-bezier(0.2,0,0,1)] group-hover:translate-x-1">→</span>
             </Link>
           </div>
-          <PortfolioGallery items={HOME_GALLERY_CURATED} masonry featured={2} />
+          <PortfolioGallery items={HOME_GALLERY_CURATED} masonry featured={2} phoneLimit={4} />
+          {/* Phones show six photos, then this button. Larger screens show the full
+              wall. The wrapper does the hiding: .btn sets its own display. */}
+          <div className="mt-4 sm:hidden">
+            <Link href="/portfolio" className="btn btn-dark w-full justify-center">See All {PORTFOLIO.length} Signs</Link>
+          </div>
         </div>
       </section>
 

@@ -13,7 +13,10 @@ import { getCase } from "@/data/case-studies";
 // `featured`: the first N items render as large tiles in a row above the
 // masonry so the wall has a hierarchy (design critique 2026-10-08); the count
 // of photos is unchanged.
-export default function PortfolioGallery({ limit, items, masonry = false, featured = 0 }) {
+// `phoneLimit`: in the masonry, photos past this count are hidden on phones
+// only (they stay in the page for larger screens), so a phone visitor is not
+// scrolling a two-column wall for several screens.
+export default function PortfolioGallery({ limit, items, masonry = false, featured = 0, phoneLimit }) {
   if (masonry && items) {
     const lead = items.slice(0, featured);
     const rest = items.slice(featured);
@@ -38,7 +41,7 @@ export default function PortfolioGallery({ limit, items, masonry = false, featur
         )}
         <div className="columns-2 gap-2 sm:columns-3 sm:gap-3 lg:columns-4 xl:columns-5">
           {rest.map((it, i) => (
-            <div key={`${it.src}-${i}`} className="img-outline group mb-2 overflow-hidden rounded-sm bg-cloud break-inside-avoid sm:mb-3">
+            <div key={`${it.src}-${i}`} className={`img-outline group mb-2 overflow-hidden rounded-sm bg-cloud break-inside-avoid sm:mb-3 ${phoneLimit && i >= phoneLimit ? "hidden sm:block" : ""}`}>
               <Image
                 src={it.src}
                 alt={it.alt}
