@@ -63,7 +63,7 @@ export default function HomePage() {
             the first phone screen. The photo comes after the form. From lg up the
             photo fills the right 58%. The photo's wrappers must stay
             unpositioned so it can pin to the section on desktop. */}
-        <div className="mx-auto max-w-6xl px-4 pb-10 pt-5 sm:px-6 lg:flex lg:min-h-[min(calc(100svh-8.5rem),47.5rem)] lg:items-center lg:py-3">
+        <div className="mx-auto max-w-6xl px-4 pb-4 pt-5 sm:px-6 sm:pb-8 lg:flex lg:min-h-[min(calc(100svh-8.5rem),47.5rem)] lg:items-center lg:py-3">
           <div className="flex w-full flex-col lg:max-w-[37rem]">
             {/* The claim leads; the SEO phrase lives in the first body sentence. */}
             <h1 className="text-3xl font-bold leading-[1.05] min-[430px]:text-4xl sm:text-6xl lg:text-5xl">Signs built in our own shop</h1>
@@ -97,7 +97,7 @@ export default function HomePage() {
             </div>
             {/* Reviews and two facts. Hidden on short laptop screens so the form's
                 button never drops below the fold; the header keeps Call Us Now. */}
-            <div className="mt-5 lg:mt-4 lg:[@media(max-height:719px)]:hidden">
+            <div className="mt-4 lg:[@media(max-height:719px)]:hidden">
               <TrustBar tone="dark" points={["5-year warranty", "Built in Houston"]} />
               <OfferBadge tone="dark" className="mt-4" />
             </div>
@@ -109,7 +109,7 @@ export default function HomePage() {
 
       {/* The work — image-only gallery */}
       <section className="bg-cloud">
-        <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
+        <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-16">
           <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
             <div>
               <h2 className="text-4xl font-bold text-ink sm:text-5xl">See what we actually make</h2>

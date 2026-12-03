@@ -30,14 +30,27 @@ export default function TrustBar({ tone = "light", className = "", points }) {
     )),
   ];
 
+  // Phones (owner 2026-12-02, from a screenshot of his own phone): three items
+  // wrapped two-and-one, leaving "Built in Houston" stranded on its own line. So
+  // on phones the rating takes the first line by itself and the facts share the
+  // second. With two facts or fewer they fit one line, so the divider between
+  // them shows on phones too; longer lists keep it hidden there, because a
+  // wrapped line would start with a stray divider.
+  const hasRating = Boolean(reviews?.rating);
+  const ruleOnPhones = list.length <= 2;
   return (
     <div className={`flex flex-wrap items-center gap-x-4 gap-y-2 text-sm ${text} ${className}`}>
-      {items.map((node, i) => (
-        <span key={i} className="inline-flex items-center gap-4">
-          {i > 0 && <span className={`hidden h-3 w-px sm:inline-block ${rule}`} aria-hidden="true" />}
-          {node}
-        </span>
-      ))}
+      {items.map((node, i) => {
+        const firstFact = hasRating && i === 1;
+        const showRule = i > 0;
+        const ruleCls = ruleOnPhones && !firstFact ? "inline-block" : "hidden sm:inline-block";
+        return (
+          <span key={i} className={`inline-flex items-center gap-4 ${hasRating && i === 0 ? "basis-full sm:basis-auto" : ""}`}>
+            {showRule && <span className={`h-3 w-px ${ruleCls} ${rule}`} aria-hidden="true" />}
+            {node}
+          </span>
+        );
+      })}
     </div>
   );
 }
