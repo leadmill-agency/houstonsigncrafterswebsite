@@ -98,7 +98,7 @@ export default function HomePage() {
             {/* Reviews and two facts. Hidden on short laptop screens so the form's
                 button never drops below the fold; the header keeps Call Us Now. */}
             <div className="mt-4 lg:[@media(max-height:719px)]:hidden">
-              <TrustBar tone="dark" points={["5-year warranty", "Built in Houston"]} />
+              <TrustBar tone="dark" points={["5-year warranty", "Built in Houston"]} oneLine />
               <OfferBadge tone="dark" className="mt-4" />
             </div>
           </div>
