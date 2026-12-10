@@ -29,7 +29,7 @@ const publicSans = Public_Sans({
 export const metadata = {
   metadataBase: new URL(BUSINESS.url),
   title: {
-    default: "Houston Sign Company | Channel Letters, Monument & Pole Signs",
+    default: "Houston Sign Crafters | Channel Letters, Monument & Pole Signs in Houston",
     template: "%s | Houston Sign Crafters",
   },
   description:
@@ -39,7 +39,7 @@ export const metadata = {
   openGraph: {
     type: "website",
     siteName: BUSINESS.name,
-    title: "Houston Sign Company | Channel Letters, Monument & Pole Signs",
+    title: "Houston Sign Crafters | Channel Letters, Monument & Pole Signs in Houston",
     description:
       "Channel letters, monument signs, pole signs, and storefront signs, designed, built, permitted, and installed by one Houston team.",
     url: BUSINESS.url,
