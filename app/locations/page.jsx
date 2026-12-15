@@ -6,7 +6,7 @@ import CTASection from "@/components/CTASection";
 export const metadata = {
   title: "Service Areas",
   description:
-    "Houston Sign Crafters serves the Houston, San Antonio, and Austin metros, from Katy and Sugar Land to New Braunfels and Round Rock. Design, permitting, and installation.",
+    "Signs designed, permitted and installed across the Houston, San Antonio and Austin metros, from Katy and Sugar Land to New Braunfels and Round Rock.",
   alternates: { canonical: "/locations" },
 };
 

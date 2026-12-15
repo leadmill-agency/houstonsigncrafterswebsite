@@ -6,6 +6,7 @@ import { BUSINESS } from "@/data/business";
 import PortfolioGallery from "@/components/PortfolioGallery";
 import PhoneLink from "@/components/PhoneLink";
 import { getAllMarkets } from "@/data/markets";
+import { getCaseSlugs } from "@/data/case-studies";
 
 const inlineLink = "font-medium text-ink underline decoration-fog underline-offset-2 hover:decoration-signal";
 
@@ -126,7 +127,10 @@ export default function PortfolioPage() {
             <Link href="/services/channel-letters" className={inlineLink}>channel letter signs</Link>,{" "}
             <Link href="/services/monument-signs" className={inlineLink}>monument signs</Link>,{" "}
             <Link href="/services/pole-signs" className={inlineLink}>pylon signs</Link>, and{" "}
-            <Link href="/services/storefront-signs" className={inlineLink}>storefront cabinet signs</Link>.
+            <Link href="/services/storefront-signs" className={inlineLink}>storefront cabinet signs</Link>.{" "}
+            {/* Says why the site shows two numbers: every install has a photo here, and
+                the ones with permit-drawing facts also have their own page. */}
+            {getCaseSlugs().length} of them have their own page with the sign's size and materials. Tap a photo to open it.
           </p>
           {/* Cities with a location page and at least one install in the portfolio. */}
           {cityLinks.length > 0 && (

@@ -12,7 +12,7 @@ import { BUSINESS } from "@/data/business";
 export const metadata = {
   title: "Sign Manufacturing & Installation in Houston, TX",
   description:
-    "Houston sign manufacturing: channel letters, monument signs, wall graphics, and banners, fabricated in our own shop and installed by our own crew. Free mockup and permits handled.",
+    "Houston sign manufacturing: channel letters, storefront, monument and pole signs, built in our own shop and installed by our own crew. Free design mockup.",
   alternates: { canonical: "/services" },
 };
 

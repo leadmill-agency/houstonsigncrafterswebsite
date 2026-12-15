@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { BUSINESS } from "@/data/business";
+import { BUSINESS, reviewsAsOf } from "@/data/business";
 import { TESTIMONIALS } from "@/data/testimonials";
 import PhoneLink from "@/components/PhoneLink";
 import TrustFacts from "@/components/TrustFacts";
@@ -37,8 +37,8 @@ export default function ReviewsPage() {
             What Houston business owners say about us
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-white/80">
-            We hold {BUSINESS.reviews.rating.toFixed(1)} stars from {BUSINESS.reviews.count} reviews on Google, as of
-            November 2026. The reviews below are quoted word for word from that listing, and you can
+            We hold {BUSINESS.reviews.rating.toFixed(1)} stars from {BUSINESS.reviews.count} reviews on Google, as of{" "}
+            {reviewsAsOf()}. The reviews below are quoted word for word from that listing, and you can
             read every one there.
           </p>
           <div className="mt-7 flex flex-col gap-3 sm:flex-row">

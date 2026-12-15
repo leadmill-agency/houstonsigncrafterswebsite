@@ -12,6 +12,8 @@
 // that isn't in one of those sources. No wedding signage, no indoor flat
 // letters or plaques, monuments framed as an add-on to storefront work.
 
+import { BUSINESS, reviewsAsOf } from "@/data/business";
+
 export const HOME_FAQS = [
   // ---- Cost
   {
@@ -114,7 +116,7 @@ export const HOME_FAQS = [
   },
   {
     q: "How is Houston Sign Crafters rated?",
-    a: "We hold a 5.0-star rating on Google from 34 reviews, as of November 2026. We work with storefront and restaurant owners, property managers, and general contractors across Greater Houston, and you can see completed installs for businesses like Slick City, Pizza Hut, Marshalls, Meerut BBQ, and The Peach Cobbler Factory on this site.",
+    a: `We hold a ${BUSINESS.reviews.rating.toFixed(1)}-star rating on Google from ${BUSINESS.reviews.count} reviews, as of ${reviewsAsOf()}. We work with storefront and restaurant owners, property managers, and general contractors across Greater Houston, and you can see completed installs for businesses like Slick City, Pizza Hut, Marshalls, Meerut BBQ, and The Peach Cobbler Factory on this site.`,
   },
   {
     q: "Do you work with general contractors and property managers?",

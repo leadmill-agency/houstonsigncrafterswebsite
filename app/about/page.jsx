@@ -6,7 +6,7 @@ import TrustFacts from "@/components/TrustFacts";
 export const metadata = {
   title: "About Us",
   description:
-    "Houston Sign Crafters is a family-owned Houston sign company. Texas electrical sign contractor license #19244, bonded and insured, with our own shop, crew, lifts and cranes.",
+    "Family-owned Houston sign company. Texas electrical sign contractor license #19244, bonded and insured, with our own shop, crew, lifts and cranes.",
   alternates: { canonical: "/about" },
 };
 

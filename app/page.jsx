@@ -318,8 +318,8 @@ export default function HomePage() {
               />
             </div>
             <figcaption className="mt-4 flex items-baseline gap-3">
-              <span className="font-display text-4xl font-bold text-ink">~6 weeks</span>
-              <span className="text-sm text-steel">from deposit to install, permits included</span>
+              <span className="whitespace-nowrap font-display text-4xl font-bold text-ink">4 to 5 weeks</span>
+              <span className="text-sm text-steel">from permit approval to install, for channel letters and storefront signs</span>
             </figcaption>
           </figure>
         </div>

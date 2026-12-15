@@ -54,7 +54,10 @@ export const BUSINESS = {
   // The old "4.8 from 428+ (Google & Trustpilot)" figure could not be verified
   // and three separate checks flagged it. Update these numbers when the Google
   // count moves; never round up or add other platforms.
-  reviews: { rating: 5.0, count: "34", countNumeric: 34, source: "Google", asOf: "2026-11-30" },
+  // `asOf` is the last day the count was read from the live Google listing. The
+  // weekly AI search run re-reads it every Tuesday and updates these numbers
+  // (runbook step 8), so the "as of <month>" printed on the site never goes stale.
+  reviews: { rating: 5.0, count: "34", countNumeric: 34, source: "Google", asOf: "2026-12-15" },
 
   // Verifiable differentiators for the trust bar (no unverified claims).
   trustPoints: [
@@ -95,6 +98,10 @@ export const BUSINESS = {
   sameAs: [
     // Google Business Profile (active listing, verified 2026-08-23)
     "https://maps.google.com/?cid=1476397789521901122",
+    // Yelp: claimed, and name, address, phone, site and hours matched on the
+    // weekly listing checks of 2026-12-08 and 2026-12-15. ChatGPT's local cards
+    // are built from Yelp, so this is the most useful profile link after Google.
+    "https://www.yelp.com/biz/houston-sign-crafters-houston",
     "https://www.facebook.com/profile.php?id=61579345208574",
     "https://www.brownbook.net/business/54528056/houston-sign-crafters",
     "https://citysquares.com/b/houston-sign-crafters-26818597",
@@ -178,10 +185,23 @@ export const CREDENTIALS = {
 // monument, pole or pylon signs.
 // The owner also calls this the fastest turnaround in Houston. That comparison
 // is NOT published: no competitor publishes a number to compare against.
+// One statement, used everywhere (2026-12-15: an outside audit read "4 to 5
+// weeks", "~6 weeks" and "6 to 8 weeks" on different pages as a conflict). They
+// are the same timeline measured from different points, so every page now says
+// which point it is measuring from.
 export const TURNAROUND = {
   afterPermit: "4 to 5 weeks",
-  sentence: "We install channel letter and storefront signs 4 to 5 weeks after the permit is approved. Monument signs take longer.",
+  overall: "6 to 8 weeks",
+  sentence: "We install channel letter and storefront signs 4 to 5 weeks after the permit is approved. Counting the permit wait, that is typically 6 to 8 weeks from approved design. Monument signs take longer, 10 to 12 weeks.",
 };
+
+// "December 2026", from BUSINESS.reviews.asOf. Use it wherever the review count
+// is printed with a date, so the month is never typed by hand.
+export function reviewsAsOf() {
+  const [y, m] = BUSINESS.reviews.asOf.split("-").map(Number);
+  const months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  return `${months[m - 1]} ${y}`;
+}
 
 export default BUSINESS;
 
