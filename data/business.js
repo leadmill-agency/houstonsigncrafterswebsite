@@ -102,6 +102,11 @@ export const BUSINESS = {
     // weekly listing checks of 2026-12-08 and 2026-12-15. ChatGPT's local cards
     // are built from Yelp, so this is the most useful profile link after Google.
     "https://www.yelp.com/biz/houston-sign-crafters-houston",
+    // BBB: the owner created this profile (confirmed 2026-12-15). BBB's own
+    // search lists it with our name, 1359 E 40th St, 77022 and (832) 974-2546.
+    "https://www.bbb.org/us/tx/houston/profile/signage-store/houston-sign-crafters-0915-90080126",
+    // LinkedIn company page: the owner confirmed its details are correct (2026-12-15).
+    "https://www.linkedin.com/company/houstonsigncrafters",
     "https://www.facebook.com/profile.php?id=61579345208574",
     "https://www.brownbook.net/business/54528056/houston-sign-crafters",
     "https://citysquares.com/b/houston-sign-crafters-26818597",
