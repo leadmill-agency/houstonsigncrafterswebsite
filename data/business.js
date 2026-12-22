@@ -57,7 +57,7 @@ export const BUSINESS = {
   // `asOf` is the last day the count was read from the live Google listing. The
   // weekly AI search run re-reads it every Tuesday and updates these numbers
   // (runbook step 8), so the "as of <month>" printed on the site never goes stale.
-  reviews: { rating: 5.0, count: "34", countNumeric: 34, source: "Google", asOf: "2026-12-15" },
+  reviews: { rating: 5.0, count: "34", countNumeric: 34, source: "Google", asOf: "2026-12-22" },
 
   // Verifiable differentiators for the trust bar (no unverified claims).
   trustPoints: [

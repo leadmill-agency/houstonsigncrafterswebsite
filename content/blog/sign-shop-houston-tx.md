@@ -2,6 +2,7 @@
 title: "Choosing a Sign Shop in Houston, TX: What to Ask Before You Hire"
 slug: sign-shop-houston-tx
 date: "2026-09-23"
+updated: "2026-12-22"
 description: "How to choose a sign shop in Houston: what a full-service shop does, the licensing questions to ask, red flags to avoid, and what a real estimate should include."
 author: Houston Sign Crafters
 category: Buying Guides
@@ -54,8 +55,40 @@ A trustworthy estimate separates design, permits, electrical, fabrication, and i
 
 Price depends on sign type and size, lighting, whether engineering is required, electrical work, permit and plan-review fees, and installation conditions such as access, height, and foundations. Special districts add their own reviews. Historic districts, for example, need a Certificate of Appropriateness before the city issues a sign permit. For typical ranges by sign type, see our [pricing page](/pricing) and our breakdown of [what channel letters cost in Houston](/blog/how-much-do-channel-letters-cost-in-houston).
 
+## How to check a sign shop's license yourself
+
+You do not have to take a shop's word for its license. The state licenses electrical sign contractors through the Texas Department of Licensing and Regulation, known as TDLR. Its [public license search](https://www.tdlr.texas.gov/LicenseSearch/) is free. Search the company's legal name, which is often different from the name on the truck.
+
+Check three things on the record:
+
+- the license type reads "Electrical Sign Contractor"
+- the status is active
+- the expiration date is in the future
+
+Ask the shop for its license number and its legal name before you search. A shop that holds a license gives you both without fuss. Our license is Texas Electrical Sign Contractor #19244. It is held by IMEX Enterprises LLC, the company that operates Houston Sign Crafters. Our article on [whether a sign company needs a license in Texas](/blog/does-a-sign-company-need-a-license-in-texas) explains what the license covers.
+
+Ask for proof of insurance too. A sign crew works at height on your landlord's building, so your property manager may ask for a certificate of insurance before install day. We are bonded and insured.
+
+## Ask who owns the lift and who does the install
+
+Some shops sell the sign and hire another crew to hang it. That is not wrong, but you should know before you sign. Ask who installs the sign and whose equipment they use. If the shop rents a lift or a crane for each job, your install date can depend on that rental.
+
+We own our lifts and cranes, and our own crew installs every sign. We install channel letter and storefront signs 4 to 5 weeks after the permit is approved. Monument signs take longer, 10 to 12 weeks overall.
+
+## Ask to see finished jobs with real sizes
+
+Photos show taste. Sizes show that the shop built the sign and kept the drawings. Ask for two or three finished jobs like yours, with the width, height and how the sign is lit.
+
+Here are three of ours. The sizes come from each job's permit drawing.
+
+- [Slick City Action Park's storefront sign in Webster](/portfolio/slick-city-action-park) is 31 feet wide and 15.98 feet tall. The letters are front-lit and the logo is 7.8 feet tall.
+- [Copper Espresso Bar's channel letters in Houston](/portfolio/copper-espresso-bar) are on two faces of the building. Each set is 11.34 feet wide and 3.43 feet tall, lit from the front and from behind.
+- [Clear Lake Medical Plaza's front-lit letters](/portfolio/clear-lake-medical-plaza) run 30.76 feet wide over the main entrance, with 2-foot letters.
+
+Our [portfolio of finished signs](/portfolio) has more, and each job page lists its materials. When you compare estimates, our guide to [what a sign company quote should include](/blog/what-a-sign-company-quote-should-include) shows the lines to look for.
+
 ## How we work at Houston Sign Crafters
 
-Our process follows the same steps this guide recommends. It starts with a call so we understand the business and the location. Then we visit the site to measure, photograph the mounting surface, and check for power. You get a free design mockup of the sign on your actual building, along with an itemized estimate. With your approval, we handle the permits and landlord sign-off, fabricate the sign in our Houston shop, and install it with our own crew.
+Our process follows the same steps this guide recommends. It starts with a call so we understand the business and the location. Then we visit the site to measure, photograph the mounting surface, and check for power. You get a free design mockup of the sign on your actual building, along with an itemized estimate. With your approval, we prepare and submit the permit application and help with landlord approvals. Then we build the sign in our Houston shop and install it with our own crew.
 
 Our lit signs are UL-listed, and our signs carry a 5-year warranty on materials and workmanship. If you're comparing sign shops, start with [channel letters](/services/channel-letters) or [storefront signs](/services/storefront-signs) to see what we build, or [get a quote](/quote) and we'll walk your site with you.
