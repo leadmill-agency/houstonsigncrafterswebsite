@@ -157,7 +157,7 @@ export default async function ServicePage({ params }) {
       {options.length > 0 && (
         <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
           <h2 className="text-3xl font-bold text-ink">{s.options.heading}</h2>
-          <div className="mt-8 grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
+          <div className={`mt-8 grid gap-x-6 gap-y-10 sm:grid-cols-2 ${options.length > 2 ? "lg:grid-cols-4" : ""}`}>
             {options.map((o) => (
               <figure key={o.name}>
                 <div className="relative aspect-[4/3] overflow-hidden rounded-sm bg-cloud">
@@ -165,7 +165,7 @@ export default async function ServicePage({ params }) {
                     src={o.photo.imageSrc}
                     alt={`${o.name}: ${o.photo.signType} for ${o.photo.title} in ${o.photo.location}`}
                     fill
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                    sizes={`(max-width: 640px) 100vw, (max-width: 1024px) 50vw, ${options.length > 2 ? "25vw" : "50vw"}`}
                     className="object-cover"
                     style={o.photo.objectPosition ? { objectPosition: o.photo.objectPosition } : undefined}
                   />

@@ -81,7 +81,7 @@ const AUDIENCES = {
       {
         h: "Reface or rebuild? An honest answer",
         p: "A tired monument doesn't always need to be demolished. We'll tell you when a reface saves the budget and when the structure genuinely needs replacing, with numbers for both.",
-        link: { href: "/services/monument-signs", label: "Monument signs & refacing" },
+        link: { href: "/services/sign-repair", label: "Sign repair & refacing" },
       },
       {
         h: "Compliance across jurisdictions",

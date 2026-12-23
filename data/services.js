@@ -487,41 +487,33 @@ const SERVICES = {
     order: 2,
     icon: "marker",
     img: "/portfolio/kirkwood.jpg",
-    portfolioIds: ["coopwoods-air-conditioning", "kirkwood-tech-center", "zesty-cleaners"],
+    // New ground-up monuments ONLY on this page (Rameel 2026-12-23: "only ground up monuments").
+    // No pylons, repairs, refaces, digital displays or retrofits here. Google Ads lands on it.
+    portfolioIds: ["coopwoods-air-conditioning", "kirkwood-tech-center"],
     testimonialIndex: 2,
     metaTitle: "Monument Signs in Houston, TX",
     metaDescription:
-      "Custom monument signs in Houston, TX for businesses and communities. Design, masonry, illumination, permitting, and installation. Free 1-day quote.",
+      "New monument signs in Houston, TX, built from the ground up: design, engineering, permits, foundation, masonry, and installation. Free design mockup.",
     h1: "Monument Signs in Houston, TX",
     heroSubtitle:
-      "Ground-level business signage that anchors your address, built to last and to match your brand.",
+      "New monument signs built from the ground up, from the foundation to the finished sign.",
     answer:
-      "A monument sign is the low, freestanding sign that sits at your driveway or entrance and names your business, office park, or community from the street. Unlike a tall pole sign, it sits close to the ground on a solid base (masonry, stone, aluminum, or acrylic) and can be lit for night visibility. A lot of Houston developments and HOAs require them. We design, build, permit, and install monuments end to end, color-matched to your brand and engineered for Gulf Coast wind. Send a photo and you'll have a quote in a business day.",
+      "A monument sign is the low, freestanding sign that sits at your driveway or entrance and names your business, school, office park, or community from the street. It stands on a solid base of brick, stone, or aluminum, and it can be lit for night visibility. We build new monument signs from the ground up: design, engineering, permits, foundation, base, sign, and installation, color-matched to your brand and built for Gulf Coast wind. Send us the location, or your plans if you have them. After a free site survey you get a design mockup with an itemized estimate.",
     // Depth blocks (2026-11-25): photos per option, published prices, specs from our
     // permit drawings, named jobs, buyer types and verified city rules. Facts only;
     // sources are the permit drawings, data/pricing.js and app/sign-permits.
     options: {
-      "heading": "Monument and ground signs we have built",
+      "heading": "What a monument sign can look like",
       "items": [
         {
           "name": "Brick base with a tenant directory",
           "id": "kirkwood-tech-center",
-          "body": "A masonry base with a lit cabinet and tenant panels that can be swapped as businesses change. Built for an office park in Stafford."
+          "body": "A masonry base with a lit cabinet and a panel for each tenant, at an office park in Stafford."
         },
         {
           "name": "Brick monument for one business",
           "id": "coopwoods-air-conditioning",
           "body": "A single-name sign on a brick base at the street, for a business with its own frontage."
-        },
-        {
-          "name": "Post-and-panel sign",
-          "id": "rig-runner",
-          "body": "A panel between two posts. The simplest kind of ground sign."
-        },
-        {
-          "name": "Tall multi-tenant sign",
-          "id": "at-home-shopping-center",
-          "body": "When a center needs to be seen from farther away, a pylon does the job. See [pole and pylon signs](/services/pole-signs)."
         }
       ]
     },
@@ -568,10 +560,6 @@ const SERVICES = {
         [
           "Base",
           "Masonry, stone, or aluminum, matched to your building."
-        ],
-        [
-          "Rebuilds",
-          "We can rebuild on an existing monument. Clear Lake Medical Plaza was a redevelopment of the sign already on the site."
         ]
       ],
       "note": "From our permit drawings for the Clear Lake Medical Plaza monument."
@@ -610,20 +598,28 @@ const SERVICES = {
       "heading": "Who buys monument signs",
       "items": [
         {
+          "who": "General contractors and developers",
+          "body": "Building from an architect's drawings? Send us the plans and we price the monument from them, with an itemized estimate."
+        },
+        {
+          "who": "Schools and churches",
+          "body": "A monument at the entrance names the campus from the road. We match the masonry and colors to your buildings."
+        },
+        {
+          "who": "Subdivisions and HOAs",
+          "body": "An entrance monument names the neighborhood. We design it to your development's sign criteria."
+        },
+        {
           "who": "Office parks and multi-tenant buildings",
-          "body": "One sign at the entrance names every tenant. Kirkwood Tech Center uses a brick monument with a tenant directory."
+          "body": "One sign at the entrance names every tenant. Kirkwood Tech Center uses a brick monument with a tenant directory. See how we work with [property managers](/property-managers)."
         },
         {
           "who": "Medical plazas",
-          "body": "Patients need to find the right driveway. We rebuilt the monument at Clear Lake Medical Plaza and made the lit letters on the building."
+          "body": "Patients need to find the right driveway. At Clear Lake Medical Plaza we did the monument at the street and the lit letters on the building."
         },
         {
           "who": "Businesses with their own street frontage",
           "body": "A monument at the road works when the building sits back from traffic. Coopwood's Air Conditioning has one."
-        },
-        {
-          "who": "Property managers and developers",
-          "body": "We often build the monument with the building letters, so the colors, lighting, and permits match. See how we work with [property managers](/property-managers)."
         }
       ]
     },
@@ -631,12 +627,12 @@ const SERVICES = {
       {
         heading: "What is a monument sign?",
         body:
-          "A monument sign is a low-profile freestanding sign mounted on a base rather than on tall poles. It typically combines a structural base (brick, stone veneer, stucco, or aluminum) with a sign face that carries your name and logo, and often a changeable-copy or digital panel for tenants or messages. Because they sit at eye level near the road, monuments are excellent for driver visibility and curb appeal. The [Kirkwood Tech Center monument](/portfolio) is a recent example, a brick base with a stacked tenant directory for an office park.",
+          "A monument sign is a low-profile freestanding sign mounted on a base rather than on tall poles. It typically combines a structural base (brick, stone veneer, stucco, or aluminum) with a sign face that carries your name and logo, or a directory of tenant names. Because they sit at eye level near the road, monuments are excellent for driver visibility and curb appeal. The [Kirkwood Tech Center monument](/portfolio) is a recent example, a brick base with a stacked tenant directory for an office park.",
       },
       {
         heading: "How do you build monument signs?",
         body:
-          "The structure is a welded square-tube frame skinned with an aluminum cabinet. The base gets brick, stone veneer, stucco, or a painted aluminum finish to match your building. Faces are routed aluminum or acrylic, with push-through acrylic letters when you want a premium lit look at night. Lighting and any changeable panels wire back through a serviceable access panel, so a bulb or a tenant name can be swapped without opening the whole sign. When size or wind load calls for it, we coordinate stamped engineering before the footing is poured.",
+          "We start with the foundation. When size or wind load calls for it, we coordinate stamped engineering before the footing is poured. The structure is a welded square-tube frame skinned with an aluminum cabinet. The base gets brick, stone veneer, stucco, or a painted aluminum finish to match your building. Faces are routed aluminum or acrylic, with push-through acrylic letters when you want a premium lit look at night. Lighting wires back through an access panel, so it can be reached without opening the whole sign.",
       },
       {
         heading: "Where are monument signs used in Houston?",
@@ -655,26 +651,24 @@ const SERVICES = {
       },
     ],
     faqs: [
-      { q: "How long does a monument sign take to build?", a: "Monument signs take longer than wall signs because of the base construction and permitting, typically several weeks. We give you a realistic timeline with your quote." },
-      { q: "Can you add changeable or digital message panels?", a: "Yes. We build monuments with manual changeable-copy tracks or programmable LED message centers, depending on your needs and local code." },
+      { q: "How long does a monument sign take to build?", a: "Plan on 10 to 12 weeks for most projects. Monument signs take longer than wall signs because of the engineering, the permit, and the foundation. We give you a realistic timeline with your quote." },
+      { q: "Can you build from an architect's plans?", a: "Yes. Send us the drawings and we price the monument from them, with an itemized estimate. We coordinate the engineering and help with the permit." },
       { q: "Will it match my building and brand?", a: "Yes. We match masonry, colors, and finishes to your building and brand, and show it in a design mockup before construction." },
-      { q: "Do you replace or reface existing monument signs?", a: "We do. If your base is sound, refacing the sign panel is a cost-effective way to rebrand without rebuilding the whole monument." },
-      { q: "What is the difference between a monument sign and a pylon sign?", a: "A monument sign sits low on a solid base. A pylon sign lifts the cabinet high on one or two poles so drivers see it from farther away, which suits shopping centers near highways. We design and build both." },
       { q: "How much does a monument sign cost in Houston?", a: "Most monument signs run $6,000 to $50,000 and up installed, depending on size, base material, illumination, and engineering. Our pricing page lists the full ranges, and your written quote itemizes everything." },
       { q: "Should I get a monument sign or a storefront sign first?", a: "For most businesses the storefront sign comes first, because it is what customers read from the parking lot and the road. A monument sign usually makes sense as part of a larger package, for a center entrance, or where the building sits far back from the street. We will tell you honestly whether a monument earns its cost for your site." },
       { q: "Does a monument sign need engineering?", a: "Often, yes. It depends on the city and the size of the sign. Pearland requires a professional engineer to certify the design of every permanent sign that needs a permit, and unincorporated Harris County asks for engineer-sealed foundation drawings on ground signs 30 feet or taller. A monument's base and foundation are part of that. We coordinate the engineer and include it in the permit package." },
-      { q: "Do you build multi-tenant monument signs for property managers?", a: "Yes. We design and build multi-tenant monuments with changeable tenant panels, and we handle panel swaps, refacing, and LED retrofits on monuments that are already standing, often on short notice when a new tenant needs to open." },
+      { q: "Do you build multi-tenant monument signs for property managers?", a: "Yes. We design and build new multi-tenant monuments with a panel for each tenant, sized to your building and the city's sign rules." },
       { q: "Can a monument sign be lit?", a: "Yes. Monument signs can be internally lit, with lit faces or push-through letters, or externally lit with ground fixtures. Lit monuments sit at the top of the price range and need an electrical permit, which we pull with the sign permit." },
       { q: "What is the process for a monument sign?", a: "We call to confirm fit, survey the site for measurements and utilities, then send a design mockup and an itemized estimate that separates design, engineering, permits, materials, and installation. After approval we pull the permits, build the sign, pour the foundation, and install. Most projects run 10 to 12 weeks." },
     ],
     process: [
-      { t: "Send a photo of the site", b: "Show us where the sign goes and what should be on it. We review it and call you within one business day." },
+      { t: "Send the location or your plans", b: "Show us where the sign goes and what should be on it. We review it and call you within one business day." },
       { t: "Site survey", b: "Sightlines, setbacks, utilities, and exact measurements at your location." },
       { t: "Design mockup with your estimate", b: "The monument designed to your brand and your development's criteria, with an itemized estimate." },
       { t: "Permits and engineering", b: "We pull the permit and coordinate stamped engineering when wind load or size requires it." },
       { t: "Build and installation", b: "Welded frame, finished cabinet, masonry base, footing, crane set, and cleanup by our own crew. 5-year warranty." },
     ],
-    related: ["channel-letters", "pole-signs", "storefront-signs"],
+    related: ["channel-letters", "storefront-signs", "interior-signs"],
   },
 
   // Added 2026-09-19 per Rameel: pole/pylon signs are a named core product
