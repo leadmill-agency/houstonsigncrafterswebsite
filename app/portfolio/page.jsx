@@ -163,7 +163,7 @@ export default function PortfolioPage() {
             {services.map((s) => (
               <Link key={s.slug} href={`/services/${s.slug}`} className="group bg-white p-6 transition-colors hover:bg-cloud">
                 <h3 className="font-display text-lg font-semibold text-ink group-hover:text-signal-600">{s.name}</h3>
-                <p className="mt-1 text-sm text-steel">{s.heroSubtitle}</p>
+                <p className="mt-1 text-sm text-steel">{s.cardText || s.heroSubtitle}</p>
                 <span className="mt-3 inline-block text-sm font-semibold text-signal-600">View →</span>
               </Link>
             ))}

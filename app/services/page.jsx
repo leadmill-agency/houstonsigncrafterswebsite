@@ -52,7 +52,7 @@ export default function ServicesHub() {
           {services.map((s) => (
             <Link key={s.slug} href={`/services/${s.slug}`} className="group flex flex-col rounded-sm bg-white p-6 transition-colors hover:bg-cloud">
               <h2 className="font-semibold text-ink group-hover:text-signal-600">{s.name}</h2>
-              <p className="mt-1 flex-1 text-sm text-steel">{s.heroSubtitle}</p>
+              <p className="mt-1 flex-1 text-sm text-steel">{s.cardText || s.heroSubtitle}</p>
               <span className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-signal-600">
                 Learn more →
               </span>

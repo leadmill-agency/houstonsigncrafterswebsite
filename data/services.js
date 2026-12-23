@@ -32,10 +32,13 @@ const SERVICES = {
     metaDescription:
       "Custom illuminated channel letter signs in Houston, TX. Design, fabrication, permitting, and licensed installation. Free quote within one business day.",
     h1: "Channel Letter Signs in Houston, TX",
-    heroSubtitle:
+    // Card text on /services and /portfolio; the hero line below answers the search directly.
+    cardText:
       "Custom illuminated storefront lettering, designed, fabricated, permitted, and installed by one Houston team.",
+    heroSubtitle:
+      "Houston Sign Crafters designs, builds, and installs channel letter signs in Houston. Most lit storefront sets cost $4,000 to $12,000 installed and take 6 to 8 weeks from approved design.",
     answer:
-      "Channel letters are the 3D letters you see across the top of most storefronts, usually lit with LEDs, mounted right to the building, spelling out your name. They're the go-to storefront sign in Houston because they read clean day and night and pass most city and landlord codes. We build the whole thing ourselves: a mockup so you see it first, UL-listed fabrication in our shop, the City permits, and our own crew on install day. Most jobs are quoted in one business day, up in a few weeks, and carry a 5-year warranty.",
+      "Channel letters are individual 3D letters mounted on the front of a building, usually lit with LEDs. Houston Sign Crafters builds them in its own Houston shop and installs them with its own crew. Simple non-lit sets start around $2,000, most lit storefront sets cost $4,000 to $12,000, and large systems run past $20,000, installed. We install 4 to 5 weeks after the permit is approved, which is typically 6 to 8 weeks from approved design. We help with the city permit and landlord approval, and every set carries a 5-year warranty. After a free site survey, you get a design mockup and an itemized estimate within one business day.",
     // Depth blocks (2026-11-25): photos per option, published prices, specs from our
     // permit drawings, named jobs, buyer types and verified city rules. Facts only;
     // sources are the permit drawings, data/pricing.js and app/sign-permits.
@@ -307,10 +310,13 @@ const SERVICES = {
     metaDescription:
       "Custom storefront signs in Houston, TX: lit channel letters, cabinet signs, dimensional letters, and window graphics. Designed, permitted, and installed in-house. Free quote in one business day.",
     h1: "Storefront Signs in Houston, TX",
-    heroSubtitle:
+    // Card text on /services and /portfolio; the hero line below answers the search directly.
+    cardText:
       "The sign over your door, done right: designed, built, permitted, and installed by one Houston crew.",
+    heroSubtitle:
+      "Houston Sign Crafters designs, builds, and installs storefront signs in Houston. Most lit channel letter signs cost $4,000 to $12,000 installed and take 6 to 8 weeks from approved design.",
     answer:
-      "A storefront sign is the sign that names your business on the front of your building, and it usually means one of four things: lit channel letters, a cabinet (lightbox) sign, non-lit dimensional letters, or window graphics. Most Houston storefronts use lit channel letters because they read day and night and pass most landlord criteria. We handle the whole job in-house: a mockup on a photo of your actual storefront, UL-listed fabrication in our Houston shop, the city permit, and installation by our own crew, backed by a 5-year warranty. Send a photo and you'll have a written quote in one business day.",
+      "A storefront sign names your business on the front of your building. It is usually one of four things: lit channel letters, a cabinet (lightbox) sign, non-lit dimensional letters, or window graphics. Most Houston storefronts use lit channel letters because they read day and night. Houston Sign Crafters builds storefront signs in its own Houston shop and installs them with its own crew, 4 to 5 weeks after the permit is approved. We help with the city permit and landlord approval, and every sign carries a 5-year warranty. After a free site survey, you get a mockup on a photo of your storefront and an itemized estimate within one business day.",
     // Depth blocks (2026-11-25): photos per option, published prices, specs from our
     // permit drawings, named jobs, buyer types and verified city rules. Facts only;
     // sources are the permit drawings, data/pricing.js and app/sign-permits.
@@ -495,10 +501,13 @@ const SERVICES = {
     metaDescription:
       "New monument signs in Houston, TX, built from the ground up: design, engineering, permits, foundation, masonry, and installation. Free design mockup.",
     h1: "Monument Signs in Houston, TX",
-    heroSubtitle:
+    // Card text on /services and /portfolio; the hero line below answers the search directly.
+    cardText:
       "New monument signs built from the ground up, from the foundation to the finished sign.",
+    heroSubtitle:
+      "Houston Sign Crafters builds new monument signs in Houston, from the foundation to the finished sign. They cost $6,000 to $50,000 or more installed, and most projects take 10 to 12 weeks.",
     answer:
-      "A monument sign is the low, freestanding sign that sits at your driveway or entrance and names your business, school, office park, or community from the street. It stands on a solid base of brick, stone, or aluminum, and it can be lit for night visibility. We build new monument signs from the ground up: design, engineering, permits, foundation, base, sign, and installation, color-matched to your brand and built for Gulf Coast wind. Send us the location, or your plans if you have them. After a free site survey you get a design mockup with an itemized estimate.",
+      "A monument sign is the low, freestanding sign at your driveway or entrance that names your business, school, office park, or community from the street. Houston Sign Crafters builds new monument signs from the ground up: design, engineering, permits, foundation, base, sign, and installation. Prices run from $6,000 to $50,000 or more installed, and masonry, foundations, and engineering drive the range. Plan on 10 to 12 weeks for most projects. The base can be brick, stone, or aluminum, and the sign can be lit for night visibility. Send us the location, or your plans if you have them. After a free site survey, you get a design mockup with an itemized estimate.",
     // Depth blocks (2026-11-25): photos per option, published prices, specs from our
     // permit drawings, named jobs, buyer types and verified city rules. Facts only;
     // sources are the permit drawings, data/pricing.js and app/sign-permits.
@@ -687,10 +696,13 @@ const SERVICES = {
     metaDescription:
       "Custom pole and pylon signs in Houston, TX: design, engineering, permitting, fabrication, and crane installation for shopping centers and highway sites.",
     h1: "Pole & Pylon Signs in Houston, TX",
+    // Card text on /services and /portfolio; the hero line below answers the search directly.
+    cardText:
+      "High-visibility freestanding signage for shopping centers, pad sites, and highway frontage, designed, managed, and installed by one Houston team.",
     heroSubtitle:
-      "High-visibility freestanding signage for shopping centers, pad sites, and highway frontage — designed, managed, and installed by one Houston team.",
+      "Houston Sign Crafters designs, builds, and installs pole and pylon signs in Houston for shopping centers, pad sites, and highway frontage. Our own crew installs them with our own cranes.",
     answer:
-      "A pole sign (or pylon sign) lifts your name high above the road on one or two steel supports, so drivers see you from a distance — from the feeder, the intersection, or across a full parking lot. It's the sign that pulls traffic into shopping centers, gas stations, restaurants, and pad sites on busy Houston corridors. We handle the whole project: design mockup, stamped engineering and wind-load calculations when the height requires them, the city or county permit, cabinet fabrication in our shop, and crane installation by our own crew. Send a photo of the site and you'll hear from us within one business day.",
+      "A pole sign, also called a pylon sign, lifts your name above the road on one or two steel supports so drivers can see it from a distance. Houston Sign Crafters builds the sign cabinets in its Houston shop and installs them with its own crew. The job includes a design mockup, stamped engineering and wind-load calculations when the height requires them, help with the city or county permit, and crane installation. Most projects run several weeks to a few months, depending on the jurisdiction. The cost depends on height, steel, footing, and lighting, so we price each site after a free survey and send an itemized estimate.",
     // Depth blocks (2026-11-25): photos per option, published prices, specs from our
     // permit drawings, named jobs, buyer types and verified city rules. Facts only;
     // sources are the permit drawings, data/pricing.js and app/sign-permits.
@@ -829,10 +841,13 @@ const SERVICES = {
     metaDescription:
       "Commercial awnings and canopies for storefronts, walkways, patios, and drive-thrus. Designed, engineered, permitted, and installed anywhere in Texas, with local staff in Houston, San Antonio, and Austin.",
     h1: "Commercial Awnings & Canopies in Houston and Across Texas",
-    heroSubtitle:
+    // Card text on /services and /portfolio; the hero line below answers the search directly.
+    cardText:
       "Storefront awnings, walkway and entry canopies, patio covers, and drive-thru structures. Built in our Houston shop and installed anywhere in Texas, with local staff in Houston, San Antonio, and Austin.",
+    heroSubtitle:
+      "Houston Sign Crafters builds commercial awnings and canopies in its Houston shop and installs them anywhere in Texas. We cover storefronts, walkways, patios, and drive-thrus.",
     answer:
-      "A commercial awning or canopy does two jobs at once: it shades and shelters your customers, and it puts your brand on the front of the building. We handle awning and canopy projects end to end — design, in-house fabrication, engineering coordination, permitting, and installation — for storefronts, restaurant patios, walkways between buildings, school and church entries, and drive-thru lanes. We take on awning and canopy projects across all of Texas, with local staff in Houston, San Antonio, and Austin. Send us photos of the building or the plans from your GC, and we'll tell you within one business day whether it's a fit.",
+      "A commercial awning or canopy shades and shelters your customers and can carry your brand on the front of the building. Houston Sign Crafters designs, builds, and installs awnings and canopies across Texas, with local staff in Houston, San Antonio, and Austin. We work on storefronts, restaurant patios, walkways between buildings, school and church entries, and drive-thru lanes. We build them in our own Houston shop, coordinate the engineering, prepare the permit package, and install them with our own crew. Send us photos of the building or the plans from your general contractor, and we'll tell you within one business day whether it's a fit.",
     sections: [
       {
         heading: "What kinds of awnings and canopies do you handle?",
@@ -1101,10 +1116,13 @@ const SERVICES = {
     metaDescription:
       "Sign repair in Houston, TX: dark channel letters, storm damage, cracked faces, LED retrofits, and full refurbishment — even for signs we didn't build.",
     h1: "Sign Repair & Refurbishment in Houston, TX",
+    // Card text on /services and /portfolio; the hero line below answers the search directly.
+    cardText:
+      "Dark letters, cracked faces, storm damage, tired cabinets: we diagnose, repair, and refurbish commercial signs across Houston, including signs we didn't build.",
     heroSubtitle:
-      "Dark letters, cracked faces, storm damage, tired cabinets — we diagnose, repair, and refurbish commercial signs across Houston, including signs we didn't build.",
+      "Houston Sign Crafters repairs and refurbishes business signs across Houston, including signs other companies built. We fix dark letters, cracked faces, and storm damage.",
     answer:
-      "A dark or damaged sign costs you customers every night it stays broken — and it tells everyone driving past that the business behind it isn't paying attention. We handle sign repair and refurbishment in Houston and across the metro area: channel letters with dead sections, cabinets with failed lighting, cracked or faded faces, storm and wind damage, and rusted or peeling structures that need a refresh instead of a replacement. You don't need to know what's wrong — we diagnose on site, then give you an itemized quote that says exactly what failed and what fixing it costs. And yes, we work on signs other companies built.",
+      "Houston Sign Crafters repairs commercial signs across the Houston area, including signs we didn't build. We fix channel letters with dead sections, cabinets with failed lighting, cracked or faded faces, storm and wind damage, and rusted or peeling structures. We also convert older signs to LED. Repair is usually cheaper than replacement when the structure is sound and only one part has failed. You don't need to know what's wrong. We find the problem on site, then give you an itemized quote that says what failed and what it costs to fix. We hold Texas Electrical Sign Contractor license #19244.",
     // Depth blocks (2026-11-25): photos per option, published prices, specs from our
     // permit drawings, named jobs, buyer types and verified city rules. Facts only;
     // sources are the permit drawings, data/pricing.js and app/sign-permits.
